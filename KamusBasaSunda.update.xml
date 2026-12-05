@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/update/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+    <identifier value="KamusBasaSunda" />
+    <version value="2.1.2" />
+    <update-download>
+        <src xlink:href="https://github.com/Ilhamkang/Libre-Office-Sunda-Tools/releases/download/v2.1.2/KamusBasaSunda-2.1.2.oxt" />
+    </update-download>
+    <dependencies>
+        <d:OpenOffice.org-minimal-version value="3.2" d:name="OpenOffice.org 3.2" />
+    </dependencies>
+    <publisher>
+        <name xlink:href="https://github.com/Ilhamkang/Libre-Office-Sunda-Tools" lang="en">Ilham Nurwansah</name>
+        <name xlink:href="https://github.com/Ilhamkang/Libre-Office-Sunda-Tools" lang="su">Ilham Nurwansah</name>
+    </publisher>
+    <release-notes>
+        <src xlink:href="https://github.com/Ilhamkang/Libre-Office-Sunda-Tools/releases/tag/v2.1.2" lang="en" />
+        <src xlink:href="https://github.com/Ilhamkang/Libre-Office-Sunda-Tools/releases/tag/v2.1.2" lang="su" />
+    </release-notes>
+</description>
