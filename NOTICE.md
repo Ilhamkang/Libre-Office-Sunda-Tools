@@ -17,6 +17,12 @@ precedence over the repository-wide `LICENSE`.
   linguistic reference only; it is not redistributed with this package.
 - **Kamus Basa Sunda** (Sacadibrata/Satjadibrata) and the legacy
   `dictionary_SU.txt` word list, as referenced by the original repository.
+- **R. Satjadibrata, *Kamus Basa Sunda*, 3rd printing (2005, Kiblat Buku
+  Utama)**: clean single-token lemma and sublemma word forms are imported into
+  `data/lexicon.tsv` and the generated `su_ID.dic`. No definitions, examples,
+  grammatical prose, ambiguous spans, or multiword material are redistributed.
+  The source PDF is not redistributed. We retain attribution; the original
+  work remains © R. Satjadibrata / Kiblat Buku Utama.
 - **Wikikamus Basa Sunda** (<https://su.wiktionary.org>) for part of the
   Sundanese headword list. Wiktionary content is available under CC BY-SA;
   retain attribution when redistributing derived data.
@@ -24,10 +30,9 @@ precedence over the repository-wide `LICENSE`.
   of the earlier LibreOffice Indonesian/Sundanese package. Its historical
   notices are preserved in `info/long-description.txt`.
 
-The source lexicon from `hunspell-su` was compiled with OCR from printed
-dictionaries. A license notice in that repository does not by itself resolve
+A license notice in that repository does not by itself resolve
 the rights of the original printed works. Before distributing a release,
-verify the provenance of the OCR-derived entries or replace them with data
+verify the provenance of imported entries or replace them with data
 whose licensing is clear.
 
 ## Code

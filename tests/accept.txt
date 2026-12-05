@@ -152,3 +152,22 @@ paradaban
 pangbarakan
 pamatuhan
 panyawéran
+
+# Satjadibrata (Kamus Basa Sunda, 2005) lemmas + sublemmas
+ajahan
+aceng-acengan
+ngaceng
+adatna
+adegan
+ngadegkeun
+katutuluyan
+pamadegan
+pangantén
+ngabéi
+ngistrénan
+kamarasan
+papacuan
+petétan
+karejut
+saéran
+teka-teka

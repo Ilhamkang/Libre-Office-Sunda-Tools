@@ -5,7 +5,7 @@
 #   make oxt     build dist/KamusBasaSunda-<version>.oxt
 #   make clean   remove build artifacts
 
-VERSION := 2.1.0
+VERSION := 2.1.1
 BUILD_DIR := build/oxt
 DIST_DIR := dist
 OXT := $(DIST_DIR)/KamusBasaSunda-$(VERSION).oxt

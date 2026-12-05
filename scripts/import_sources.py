@@ -5,6 +5,7 @@
 Sources:
   * vendor/hunspell-su/su_ID.dic  (upstream Sundanese corpus, MPL-2.0)
   * dictionary_SU.txt             (legacy local word list)
+  * data/sacadibrata.tsv          (optional, ignored generated input; word forms only)
 
 The output is data/lexicon.tsv.  The Hunspell .dic file is generated from
 that TSV by scripts/build_dic.py, so the TSV is the single source of truth.
@@ -15,6 +16,7 @@ Run from the repository root:
 
 from __future__ import annotations
 
+import csv
 import re
 import unicodedata
 from pathlib import Path
@@ -24,8 +26,7 @@ UPSTREAM_DIC = ROOT / "vendor" / "hunspell-su" / "su_ID.dic"
 LEGACY_DIC = ROOT / "dictionary_SU.txt"
 
 LEXICON_TSV = ROOT / "data" / "lexicon.tsv"
-PHRASES_TXT = ROOT / "data" / "phrases.txt"
-REVIEW_TSV = ROOT / "data" / "review_queue.tsv"
+SACADIBRATA_TSV = ROOT / "data" / "sacadibrata.tsv"  # optional ignored generated input
 
 # Entries that need an explicit flag assignment. These are the obvious
 # undergeneration/overgeneration cases found while testing against the
@@ -234,6 +235,50 @@ def read_legacy() -> tuple[list[str], list[str]]:
     return words, phrases
 
 
+
+def read_sacadibrata() -> list[tuple[str, str]]:
+    """Return (form, kind) for clean single-token Satjadibrata forms.
+
+    Reads an optional ignored generated input file if present, and preserves
+    already-imported `source=sacadibrata` rows from the current lexicon.
+    Nothing here reads or requires generated work files in the repo.
+    """
+    out: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    def add(form: str, kind: str, status: str = "valid", source: str = "sacadibrata") -> None:
+        form = form.strip()
+        kind = kind.strip()
+        if not form:
+            return
+        if source != "sacadibrata" and status != "valid":
+            return
+        if status and status != "valid" and source != "sacadibrata":
+            return
+        if any(c.isspace() for c in form) or "/" in form:
+            return
+        key = form.lower()
+        if key in seen:
+            return
+        seen.add(key)
+        out.append((form, kind))
+
+    for path in (SACADIBRATA_TSV, LEXICON_TSV):
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8", newline="") as handle:
+            reader = csv.DictReader(handle, delimiter="\t")
+            for row in reader:
+                source = (row.get("source") or "").strip()
+                status = (row.get("status") or "").strip()
+                # generated extraction file
+                if "form" in (reader.fieldnames or []):
+                    add(row.get("form") or "", row.get("kind") or "", status, source or "sacadibrata")
+                # current master lexicon
+                elif source == "sacadibrata":
+                    add(row.get("lemma") or "", row.get("notes") or "", "valid", source)
+    return out
+
 def add_review(queue: list[tuple[str, str, str, str]], entry: dict[str, str]) -> None:
     base = entry["lemma"]
     reasons: list[str] = []
@@ -268,6 +313,21 @@ def main() -> None:
                 "source": "local",
                 "notes": "legacy local list",
             }
+
+    # Satjadibrata (Kamus Basa Sunda, 2005) lemmas and sublemmas.
+    # Only clean single-token word forms are imported; definitions and
+    # multiword examples are kept out of the Hunspell dictionary.
+    for form, kind in read_sacadibrata():
+        key = form.lower()
+        if key in entries:
+            # keep existing curated flags/source; do not mutate existing rows
+            continue
+        entries[key] = {
+            "lemma": form,
+            "flags": "",
+            "source": "sacadibrata",
+            "notes": kind,
+        }
 
     for lemma, flags in FLAG_FIXES.items():
         key = lemma.lower()
@@ -313,22 +373,9 @@ def main() -> None:
                 row.pop()
             handle.write("\t".join(row) + "\n")
 
-    phrases = sorted(
-        set(legacy_phrases) | set(MANUAL_PHRASES), key=sort_key
-    )
-    PHRASES_TXT.write_text("\n".join(phrases) + "\n", encoding="utf-8")
-
-    review: list[tuple[str, str, str, str]] = []
-    for item in ordered:
-        add_review(review, item)
-    with REVIEW_TSV.open("w", encoding="utf-8", newline="\n") as handle:
-        handle.write("lemma\tflags\tsource\treasons\n")
-        for row in review:
-            handle.write("\t".join(row) + "\n")
-
+    # Multiword phrases and review notes are not spellchecker package data
+    # and are intentionally not emitted as generated work files.
     print(f"{LEXICON_TSV}: {len(ordered)} entries")
-    print(f"{PHRASES_TXT}: {len(phrases)} phrases")
-    print(f"{REVIEW_TSV}: {len(review)} entries flagged for review")
 
 
 if __name__ == "__main__":

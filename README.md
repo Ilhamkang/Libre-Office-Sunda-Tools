@@ -3,9 +3,9 @@
 Perkakas basa Sunda untuk LibreOffice: kamus éjahan (spellchecker) dan
 pamenggal kecap (hyphenation).
 
-> Status: **2.1.0**. Morfologi afiks disusun ulang dari *Tatabasa Sunda
+> Status: **2.1.1**. Morfologi afiks disusun ulang dari *Tatabasa Sunda
 > Kiwari* (2003); tes terima/tolak, cakupan korpus, dan paket OXT sudah
-> berjalan. Audit penugasan flag dan entri hasil OCR masih berkelanjutan.
+> berjalan. Audit penugasan flag dan entri masih berkelanjutan.
 
 ## Eusi paket
 
@@ -13,9 +13,9 @@ pamenggal kecap (hyphenation).
 - `su_ID.aff` — aturan afiks basa Sunda.
 - `hyph_su_ID.dic` — pola pamenggal kecap.
 - `data/lexicon.tsv` — sumber utama lema + flag.
-- `data/phrases.txt` — frasa multi-kata yang tidak dimasukkan ke `.dic`.
-- `data/review_queue.tsv` — entri yang perlu ditinjau (OCR, kata serapan,
-  singkatan, kandidat kata Indonesia).
+- bentuk kata lema + sublema tunggal-kata dari Kamus Basa Sunda
+  Satjadibrata (2005) sudah dimasukkan ke `data/lexicon.tsv`, hanya bentuk
+  kata, bukan definisi.
 - `vendor/hunspell-su/` — snapshot korpus `hunspell-su` untuk reproduksibilitas.
 
 ## Build
@@ -39,6 +39,9 @@ cakupan korpus dilewati.
 
 - [Wikikamus Basa Sunda](https://su.wiktionary.org) — daftar lema.
 - Kamus Basa Sunda (Sacadibrata/Satjadibrata) — rujukan kosakata.
+- R. Satjadibrata, *Kamus Basa Sunda*, cetakan ketiga (2005, Kiblat Buku
+  Utama) — lema + sublema (kata tunggal) dipakai tanpa definisi. PDF sumber
+  tidak didistribusikan.
 - **hunspell-su** oleh Taufik Rahmadiansyah — korpus leksikon, digunakan di
   bawah MPL-2.0. Analisis morfologi dalam proyek ini disusun ulang dari
   *Tatabasa Sunda Kiwari* (2003), bukan dari kerangka afiks sumber korpus.
@@ -59,7 +62,6 @@ Rincian atribusi dan lisensi ada di [NOTICE.md](NOTICE.md).
   didaftarkan sebagai entri eksplisit.
 - Awortan vokal (`kabudayaan` → `kabudayan`, `kabupatian` → `kabupatén`)
   juga ditangani sebagai entri eksplisit karena melibatkan perubahan vokal.
-- Sebagian entri hasil OCR perlu ditinjau. Lihat `data/review_queue.tsv`.
 - Pola hyphenation belum divalidasi untuk `é`, `eu`, `ng`, `ny`, dan kata
   ulang.
 

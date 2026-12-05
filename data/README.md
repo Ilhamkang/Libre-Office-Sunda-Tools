@@ -3,11 +3,8 @@
 - `lexicon.tsv` — master lexicon. Columns:
   - `lemma` — headword as written in the dictionary.
   - `flags` — Hunspell affix flags, concatenated two-character groups.
-  - `source` — `hunspell-su`, `local`, or `manual`.
+  - `source` — `hunspell-su`, `sacadibrata`, `local`, or `manual`.
   - `notes` — provenance or review note.
-- `phrases.txt` — multi-word expressions kept out of the Hunspell `.dic`.
-- `review_queue.tsv` — heuristic review list; nothing here is removed
-  automatically.
 - `known_overgeneration.txt` — forms currently accepted by the broad flag
   assignment but expected to be rejected after the morphology audit.
 
