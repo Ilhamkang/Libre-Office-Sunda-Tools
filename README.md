@@ -3,7 +3,7 @@
 Perkakas basa Sunda untuk LibreOffice: kamus éjahan (spellchecker) dan
 pamenggal kecap (hyphenation).
 
-> Status: **2.1.2**. Morfologi afiks disusun ulang dari *Tatabasa Sunda
+> Status: **2.1.1**. Morfologi afiks disusun ulang dari *Tatabasa Sunda
 > Kiwari* (2003); tes terima/tolak, cakupan korpus, dan paket OXT sudah
 > berjalan. Audit penugasan flag dan entri masih berkelanjutan.
 
@@ -17,7 +17,6 @@ pamenggal kecap (hyphenation).
   Satjadibrata (2005) sudah dimasukkan ke `data/lexicon.tsv`, hanya bentuk
   kata, bukan definisi.
 - `vendor/hunspell-su/` — snapshot korpus `hunspell-su` untuk reproduksibilitas.
-- `KamusBasaSunda.update.xml` — feed update LibreOffice; `description.xml` menunjuk ke `raw.githubusercontent.com/Ilhamkang/Libre-Office-Sunda-Tools/main/...`.
 
 ## Build
 
@@ -26,10 +25,6 @@ make build   # menghasilkan su_ID.dic dari data/lexicon.tsv
 make test    # validasi struktur + tes terima/tolak + cakupan korpus
 make oxt     # menghasilkan dist/KamusBasaSunda-<versi>.oxt
 ```
-
-## Update LibreOffice
-
-Ekstensi mendukung **Tools → Extension Manager → Check for updates**. Sumber update memakai repo `Ilhamkang/Libre-Office-Sunda-Tools` lewat `KamusBasaSunda.update.xml`; unduhan OXT disajikan dari GitHub Release repo sama. Untuk dapat menerima update otomatis, install paket yang memuat `<update-information>`, lalu rilis versi baru dengan tag + asset OXT + update feed diperbarui.
 
 Tes lookup memerlukan `spylls`:
 

@@ -2,16 +2,13 @@
 <description xmlns="http://openoffice.org/extensions/description/2006"
              xmlns:d="http://openoffice.org/extensions/description/2006"
              xmlns:xlink="http://www.w3.org/1999/xlink">
-    <version value="2.1.2" />
+    <version value="2.1.1" />
     <identifier value="KamusBasaSunda" />
     <display-name>
         <name lang="su">Kamus jeung Pamenggal Kecap Basa Sunda</name>
         <name lang="en">Sundanese Dictionary and Hyphenation</name>
     </display-name>
     <platform value="all" />
-    <update-information>
-        <src xlink:href="https://raw.githubusercontent.com/Ilhamkang/Libre-Office-Sunda-Tools/main/KamusBasaSunda.update.xml" />
-    </update-information>
     <dependencies>
         <OpenOffice.org-minimal-version value="3.2" d:name="OpenOffice.org 3.2" />
     </dependencies>
