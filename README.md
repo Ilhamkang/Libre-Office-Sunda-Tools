@@ -3,9 +3,9 @@
 Perkakas basa Sunda untuk LibreOffice: kamus éjahan (spellchecker) dan
 pamenggal kecap (hyphenation).
 
-> Status: **Phase 0**. Encoding, format `.dic`, packaging, kerangka afiks,
-> dan tes dasar sudah dibenahi. Audit morfologi dan penugasan flag masih
-> berjalan.
+> Status: **2.1.0**. Morfologi afiks disusun ulang dari *Tatabasa Sunda
+> Kiwari* (2003); tes terima/tolak, cakupan korpus, dan paket OXT sudah
+> berjalan. Audit penugasan flag dan entri hasil OCR masih berkelanjutan.
 
 ## Eusi paket
 

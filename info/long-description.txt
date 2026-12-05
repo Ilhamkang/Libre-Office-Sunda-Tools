@@ -9,14 +9,15 @@ The spellchecker is built from:
 The affix rules are based on the morphology described in *Tatabasa Sunda
 Kiwari* (2003).
 
-Status: Phase 0. Encoding, packaging, basic affixes, and regression tests are
-in place. The morphology and the flag assignment still need an audit: the
-source lexicon overgenerates some forms and misses some derived forms. See
-NOTICE.md and data/known_overgeneration.txt.
+Version 2.1.0 reworks the affix rules using the morphology described in
+*Tatabasa Sunda Kiwari* (2003), including N-/paN- allomorphs and common
+confixes. Regression tests cover accepted derivations and known
+overgeneration cases.
 
-The hyphenation file is still based on the earlier Indonesian-derived
-patterns and has not yet been validated for all Sundanese words (especially
-é, eu, ng, ny, and reduplication).
+Remaining limitations: part of the imported flag assignment still needs an
+audit, some OCR-derived entries need review (see data/review_queue.tsv),
+and the hyphenation patterns have not yet been validated for all Sundanese
+words (especially é, eu, ng, ny, and reduplication).
 
 Build the dictionary with `make build`, run the checks with `make test`, and
 build the LibreOffice package with `make oxt`.
