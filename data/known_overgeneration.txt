@@ -1,0 +1,12 @@
+# Known overgeneration cases inherited from the source lexicon's broad flag
+# assignment. These are reported, not failed, while the morphology audit is
+# in progress. When a form is fixed it may be moved to tests/reject.txt.
+diimah
+kaimah
+paimah
+piimah
+padahar
+pidahar
+sadahar
+pigeulis
+sageulis

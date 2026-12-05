@@ -1,0 +1,132 @@
+# SPDX-FileCopyrightText: 2026 Taufik Rahmadiansyah <taufiqmanganuyah14@gmail.com>
+#
+# SPDX-License-Identifier: MPL-2.0 OR GPL-2.0-only OR LGPL-2.1-only
+
+# Affix file for Sundanese dictionary
+# Adapted from hunspell-id structure
+#
+# Prefixes are abbreviated with UPPERCASE letters
+# Suffixes are abbreviated with lowercase letters.
+# 
+# D0, K0, T0 etc. are primary prefixes (di-, ka-, ti-)
+# K1, P1 etc. are the first part of circumfixes (ka-an, pa-an)
+# Ka, Pa etc. are the second part of circumfixes 
+# M0, PN are nasal prefixes (N-, paN-) with letter elision
+#
+# Sorted alphabetically: UPPERCASE first, then lowercase
+
+SET UTF-8
+TRY aeiouéngkprtslmdhbcyjywfvzAEIOUÉNGKPRTSLMDHBCYJYWFVZ
+WORDCHARS -'é
+FLAG long
+
+# For bound prefix-suffix forms (mandatory circumfixes like ka-an)
+CIRCUMFIX A1
+# Word types that cannot stand alone without affixes
+NEEDAFFIX A2
+
+# ==========================================
+# PREFIXES AND CIRCUMFIXES
+# ==========================================
+
+PFX D0 Y 1      # di-
+PFX D0 0 di     .
+
+PFX D1 Y 1      # di- (for di-keun / di-an circumfixes)
+PFX D1 0 di/A1  .
+
+SFX Da Y 1      # -an (di-an)
+SFX Da 0 an/D1A1 .
+
+SFX Dk Y 1      # -keun (di-keun)
+SFX Dk 0 keun/D1A1 .
+
+PFX K0 Y 1      # ka-
+PFX K0 0 ka     .
+
+PFX K1 Y 1      # ka- (for ka-an circumfix)
+PFX K1 0 ka/A1  .
+
+SFX Ka Y 1      # -an (ka-an)
+SFX Ka 0 an/K1A1 .
+
+PFX T0 Y 1      # ti-
+PFX T0 0 ti     .
+
+PFX S0 Y 1      # sa-
+PFX S0 0 sa     .
+
+PFX S1 Y 1      # sa- (for sa-an circumfix)
+PFX S1 0 sa/A1  .
+
+SFX Sa Y 1      # -an (sa-an)
+SFX Sa 0 an/S1A1 .
+
+PFX P0 Y 1      # pa- (without nasalization)
+PFX P0 0 pa     .
+
+PFX P1 Y 1      # pa- (for pa-an circumfix)
+PFX P1 0 pa/A1  .
+
+SFX Pa Y 1      # -an (pa-an)
+SFX Pa 0 an/P1A1 .
+
+PFX PI Y 1      # pi-
+PFX PI 0 pi     .
+
+PFX P2 Y 1      # pi- (for pi-eun circumfix)
+PFX P2 0 pi/A1  .
+
+SFX Pe Y 1      # -eun (pi-eun)
+SFX Pe 0 eun/P2A1 .
+
+# ------------------------------------------
+# NASALIZATION (M-, N-, NY-, NG-)
+# ------------------------------------------
+
+PFX M0 Y 7      # N- (Active Verb Nasalization)
+PFX M0 p m      p       # pecak -> mecak
+PFX M0 b m      b       # bawa -> mawa
+PFX M0 t n      t       # tulis -> nulis
+PFX M0 c ny     c       # cokot -> nyokot
+PFX M0 s ny     s       # singlar -> nyinglar
+PFX M0 k ng     k       # kirim -> ngirim
+PFX M0 0 ng     [aeioué] # ala -> ngala
+
+PFX PN Y 7      # paN- (Agentive/Instrumental Noun Nasalization)
+PFX PN p pam    p       # pikir -> pamikir
+PFX PN b pam    b       # bawa -> pamawa
+PFX PN t pan    t       # tulis -> panulis
+PFX PN c pany   c       # cakra -> panyakra
+PFX PN s pany   s       # singlar -> panyinglar
+PFX PN k pang   k       # kirim -> pangirim
+PFX PN 0 pang   [aeioué] # ala -> pangala
+
+# ==========================================
+# PURE SUFFIXES
+# ==========================================
+
+SFX a0 Y 1      # -an
+SFX a0 0 an     .
+
+SFX k0 Y 1      # -keun
+SFX k0 0 keun   .
+
+SFX n0 Y 1      # -na
+SFX n0 0 na     .
+
+SFX e0 Y 1      # -eun
+SFX e0 0 eun    .
+
+# ==========================================
+# REP (TYPO / SUGGESTION RULES)
+# ==========================================
+
+REP 7
+REP e é
+REP é e
+REP eu e
+REP e eu
+REP v p
+REP f p
+REP z j

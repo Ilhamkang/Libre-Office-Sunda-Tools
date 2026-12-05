@@ -1,3 +1,2 @@
-Dictionary and hyphenation files for Libreoffice 4.x
-Disesuaikan dengan Kamus Basa Sunda Sacadibrata
-Diterbitkan 7 Mei 2022 dengan lisensi MPLv2/LGPLv3+
+Kamus éjahan jeung pamenggal kecap basa Sunda pikeun LibreOffice.
+Dumasar kana Wikikamus Basa Sunda, Kamus Basa Sunda, jeung hunspell-su.

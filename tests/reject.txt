@@ -1,0 +1,9 @@
+# Indonesian-only or non-standard forms that the Sundanese dictionary
+# should reject. One word per line; lines starting with '#' are ignored.
+daharnya
+mendahar
+kedaharan
+bersihkan
+kebersihan
+memperbaiki
+dimana

@@ -1,1 +1,1 @@
-Basa Sunda dictionary and hyphenation for Libreoffice 4.x
+Basa Sunda dictionary, spellchecker, and hyphenation for LibreOffice.
