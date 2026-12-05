@@ -8,7 +8,7 @@ aa		hunspell-su
 aamis	n0	hunspell-su
 aan		sacadibrata	sublema
 aandeel		sacadibrata	sublema
-aang	k0	hunspell-su
+Aang		manual	Aang Kunaefi
 aangeteekend		sacadibrata	sublema
 aantingan		hunspell-su
 aarbénan		hunspell-su
@@ -34,6 +34,7 @@ abdul		hunspell-su
 abdulatip		hunspell-su
 abdullah		hunspell-su
 abdulrahman		hunspell-su
+Abdulrauf		manual	Ucok Abdulrauf
 abéh		hunspell-su
 abél		hunspell-su
 aben	D0M0a0k0	hunspell-su
@@ -149,6 +150,7 @@ acép		hunspell-su
 acer	M0a0	hunspell-su
 acér		hunspell-su
 aceuk	M0k0n0	hunspell-su
+Achmad		manual	Achmad Dimyati Natakusumah
 aci	M0PIPNa0e0	hunspell-su
 acin		local	legacy local list
 acing		hunspell-su
@@ -1097,7 +1099,7 @@ andeu		local	legacy local list
 andéwi		hunspell-su
 andih	D0K0M0	hunspell-su
 andihi		hunspell-su
-andika	M0	hunspell-su
+Andika		manual	Andika Hazrumy
 andil		hunspell-su
 anding		hunspell-su
 andini		hunspell-su
@@ -1107,6 +1109,7 @@ andis		hunspell-su
 andolékak		hunspell-su
 andon	M0	hunspell-su
 andong		hunspell-su
+Andra		manual	Andra Soni
 andrawina		hunspell-su
 androgini		hunspell-su
 anduing		hunspell-su
@@ -1455,7 +1458,7 @@ anual		hunspell-su
 anuang		hunspell-su
 anugerah		hunspell-su
 anulir	M0	hunspell-su
-anumerta		hunspell-su
+Anumerta		manual	Anumerta Masturi
 anus		hunspell-su
 anut	D0M0PNa0k0n0	hunspell-su
 anyam	D0K0M0PIa0e0k0	hunspell-su
@@ -1627,6 +1630,7 @@ arca	a0n0	hunspell-su
 architect		sacadibrata	sublema
 arda		hunspell-su
 ardi		hunspell-su
+Ardiwilaga		manual	Ardiwilaga
 aré	D0S0n0	hunspell-su
 aréal		hunspell-su
 aréh	M0	hunspell-su
@@ -1968,6 +1972,7 @@ atum		hunspell-su
 atung		hunspell-su
 atur	D0K0M0PNS0a0e0k0P6	hunspell-su	flag addition
 aturan	n0	hunspell-su
+Atut		manual	Ratu Atut Chosiyah
 atyuka		hunspell-su
 au		hunspell-su
 aub		hunspell-su
@@ -2237,6 +2242,7 @@ badra		hunspell-su
 badu		hunspell-su
 badud		hunspell-su
 badug	D0K0T0a0k0	hunspell-su
+Baduga		manual	Sri Baduga Maharaja component
 badui		hunspell-su
 badul		hunspell-su
 badung		hunspell-su
@@ -2635,7 +2641,8 @@ bandrolna		hunspell-su
 bandrong		hunspell-su
 bandros		hunspell-su
 bandul		hunspell-su
-bandung	D0K0a0	hunspell-su
+Bandung	Kc	manual	nomina; kabupatén/kota
+Bandung Barat	Kc	manual	nomina; kabupatén/kota
 bandungan	e0k0	hunspell-su
 bané		hunspell-su
 banéja		hunspell-su
@@ -2727,7 +2734,7 @@ bang’éng		sacadibrata	sublema
 bani	M0	hunspell-su
 baning	M0	hunspell-su
 banir		hunspell-su
-banjar	a0	hunspell-su
+Banjar	Kc	manual	nomina; kabupatén/kota
 banjarkarang		sacadibrata	sublema
 banjat		hunspell-su
 banjel	M0a0	hunspell-su
@@ -2757,7 +2764,7 @@ bantara		hunspell-su
 bantarpas		hunspell-su
 bantat		hunspell-su
 bantay	a0	hunspell-su
-banten	K0a0	hunspell-su
+Banten	Kc	manual	province / kingdom
 banténg	n0	hunspell-su
 banter	n0	hunspell-su
 banting	D0K0M0T0a0k0	hunspell-su
@@ -2865,7 +2872,7 @@ bararesih		hunspell-su
 barareuh		hunspell-su
 barasapa		hunspell-su
 barasimpangan		sacadibrata	sublema
-barat		hunspell-su
+Barat		manual	west component
 Barata		sacadibrata	lemma
 baratapa		hunspell-su
 Baratayuda		sacadibrata	sublema
@@ -3295,6 +3302,7 @@ bekah	S0	hunspell-su
 bekak		hunspell-su
 bekantan		hunspell-su
 bekas	D0K0a0k0n0	hunspell-su
+Bekasi	Kc	manual	nomina; kabupatén/kota
 bekbek	k0	hunspell-su
 békblék		hunspell-su
 béké		hunspell-su
@@ -4231,7 +4239,7 @@ bogem		hunspell-su
 bogo		hunspell-su
 bogoh	D0K0S0a0e0	hunspell-su
 bogol		hunspell-su
-bogor	k0	hunspell-su
+Bogor	Kc	manual	nomina; kabupatén/kota
 boh		hunspell-su
 bohak		hunspell-su
 bohbrol	M0	hunspell-su
@@ -4528,6 +4536,7 @@ brat		hunspell-su
 brat-brét-brot		hunspell-su
 brat-brit-brut		hunspell-su
 brata	D0	hunspell-su
+Bratakusumah		manual	Ukar Bratakusumah
 bratayuda		hunspell-su
 bray		hunspell-su
 bray-bray		hunspell-su
@@ -4880,7 +4889,7 @@ buntung	S0n0	hunspell-su
 buntut	D0a0n0	hunspell-su
 bunuh		hunspell-su
 bunut		hunspell-su
-bupati	K0a0	hunspell-su
+bupati		manual	proper office title
 bupatos		hunspell-su
 bupét		hunspell-su
 bur		hunspell-su
@@ -5929,13 +5938,15 @@ chaos		sacadibrata	sublema
 chauffeur		sacadibrata	sublema
 chef		sacadibrata	sublema
 cheque		sacadibrata	sublema
+Chosiyag		manual	variant
+Chosiyah		manual	Ratu Atut Chosiyah
 ci		hunspell-su
 ciak	S0	hunspell-su
-ciamis		manual	proper noun
+Ciamis	Kc	manual	nomina; kabupatén/kota
 cianeut		hunspell-su
 ciang-ciang		hunspell-su
 cianggur		hunspell-su
-cianjur	a0	hunspell-su
+Cianjur	Kc	manual	proper noun
 cianjuran	D0a0k0	hunspell-su
 ciasak		hunspell-su
 ciat		hunspell-su
@@ -6019,6 +6030,7 @@ cikulat		hunspell-su
 cikur	D0a0n0	hunspell-su
 cilaka	D0K0M0PIa0e0k0n0	hunspell-su
 cilebu		hunspell-su
+Cilegon	Kc	manual	nomina; kabupatén/kota
 cileuh	M0a0n0	hunspell-su
 cileuhang		hunspell-su
 cileuk	D0M0a0	hunspell-su
@@ -6034,6 +6046,7 @@ cilimit	K0a0	hunspell-su
 ciling	P0a0	hunspell-su
 cilingcingcat		hunspell-su
 cilok		hunspell-su
+Cimahi	Kc	manual	nomina; kabupatén/kota
 cimancer		hunspell-su
 cimani		hunspell-su
 Cimanuk		sacadibrata	sublema
@@ -6105,7 +6118,7 @@ cipta	D0K0M0S0a0e0k0n0	hunspell-su
 ciptaan	a0	hunspell-su
 cipuk		hunspell-su
 cirambay	a0	hunspell-su
-cirebon	a0	hunspell-su
+Cirebon	Kc	manual	nomina; kabupatén/kota
 cirekem	M0	hunspell-su
 ciremai		hunspell-su
 cireumis	a0n0	hunspell-su
@@ -6612,7 +6625,7 @@ dadalina		hunspell-su
 dadaluan		hunspell-su
 dadamento		hunspell-su
 dadampar	D0S0a0n0	hunspell-su
-dadang		hunspell-su
+Dadang		manual	Dadang Supriatna
 dadangrat		hunspell-su
 dadangu	a0	hunspell-su
 dadap	a0	hunspell-su
@@ -6794,6 +6807,7 @@ dangkal	D0	hunspell-su
 dangong	D0a0k0n0	hunspell-su
 dangsa	a0n0	hunspell-su
 dangu	D0K0e0k0n0	hunspell-su
+Danny		manual	Danny Setiawan
 dano		hunspell-su
 danow		hunspell-su
 dansa		hunspell-su
@@ -6916,7 +6930,7 @@ datawalang		hunspell-su
 dateng		hunspell-su
 datna		hunspell-su
 datu	K0a0	hunspell-su
-datuk		hunspell-su
+Datuk		manual	Datuk Djamin
 datullah		hunspell-su
 daud		hunspell-su
 dauk		hunspell-su
@@ -6993,6 +7007,7 @@ dederuk		sacadibrata	sublema
 dédés		hunspell-su
 dedet	D0K0P0T0a0k0	hunspell-su
 dédét	P0a0	hunspell-su
+Dedi		manual	Dedi Mulyadi
 dédod		hunspell-su
 dééng		hunspell-su
 déét	a0k0n0	hunspell-su
@@ -7169,6 +7184,7 @@ dépé		hunspell-su
 depek		hunspell-su
 depeng		hunspell-su
 depét		hunspell-su
+Depok	Kc	manual	nomina; kabupatén/kota
 dépok	P0a0	hunspell-su
 depong	a0	hunspell-su
 déponiren		hunspell-su
@@ -7998,6 +8014,7 @@ dimumurah		hunspell-su
 dimurah-maréh		hunspell-su
 dimurusan		sacadibrata	sublema
 dimutasi	k0	hunspell-su
+Dimyati		manual	Achmad Dimyati Natakusumah
 din		hunspell-su
 dina		hunspell-su
 dinahodaan		hunspell-su
@@ -8888,6 +8905,9 @@ diwuwung		sacadibrata	sublema
 diwuwus		sacadibrata	sublema
 diyasinan		hunspell-su
 diyasinkeun		hunspell-su
+Djamal		manual	Djamal
+Djamin		manual	Datuk Djamin
+Djoko		manual	Djoko Munandar
 dl		hunspell-su
 dllajr		hunspell-su
 do		hunspell-su
@@ -9488,7 +9508,7 @@ elih	a0	hunspell-su
 elik	M0	hunspell-su
 élik		hunspell-su
 éliminasi		hunspell-su
-éling	D0K0PNS0a0e0k0n0R1	hunspell-su	flag addition
+éling	D0K0PNS0a0e0k0n0M0R1	hunspell-su	flag addition
 élingan	a0	hunspell-su
 élingkeun	k0	hunspell-su
 élips		hunspell-su
@@ -9949,6 +9969,7 @@ eros		hunspell-su
 eruk		hunspell-su
 Érum		sacadibrata	sublema
 érupsi		hunspell-su
+Erwan		manual	Erwan Setiawan
 és		hunspell-su
 esa		hunspell-su
 ésa		local	legacy local list
@@ -10502,7 +10523,7 @@ galuang-galéong		sacadibrata	sublema
 galudra	a0n0	hunspell-su
 galugu		hunspell-su
 galugur		sacadibrata	lemma
-galuh	K0a0	hunspell-su
+Galuh	Kc	manual	nomina / karajaan/place name; no morphological split
 galuma		hunspell-su
 galumpit		hunspell-su
 galungan	a0	hunspell-su
@@ -10557,7 +10578,7 @@ gancét		hunspell-su
 gancleng		hunspell-su
 gancléng		hunspell-su
 ganda	D0k0n0	hunspell-su
-gandamana		hunspell-su
+Gandamana		manual	Ipik Gandamana
 gandang	K0a0n0	hunspell-su
 gandapura		hunspell-su
 gandar	a0	hunspell-su
@@ -10791,7 +10812,7 @@ garungsang		hunspell-su
 garura		hunspell-su
 garurawés		hunspell-su
 garurénténg		hunspell-su
-garut	a0n0	hunspell-su
+Garut	Kc	manual	nomina; kabupatén/kota
 garuwal		hunspell-su
 garwa	PIS0a0e0n0	hunspell-su
 garwaan		sacadibrata	sublema
@@ -11896,7 +11917,7 @@ guar	K0a0e0	hunspell-su
 gubag		hunspell-su
 gubah	a0	hunspell-su
 gubal-gabél		sacadibrata	sublema
-gubernur	a0	hunspell-su
+gubernur		manual	proper office title
 gubleg		hunspell-su
 gubra		hunspell-su
 gubrag		hunspell-su
@@ -12289,6 +12310,8 @@ haji	D0K0a0k0n0	hunspell-su
 hak		hunspell-su
 hak-huk		hunspell-su
 hakam		hunspell-su
+Hakamuddin		manual	Hakamuddin Djamal
+Hakamudin		manual	Hakamudin Djamal
 hakan	a0n0PN	hunspell-su	flag addition
 hakékat	n0	hunspell-su
 hakéki	n0	hunspell-su
@@ -12326,6 +12349,7 @@ haliber		sacadibrata	sublema
 halik	D0k0	hunspell-su
 halil		hunspell-su
 halilullah		hunspell-su
+Halim		manual	Wahidin Halim
 halimpu	k0n0	hunspell-su
 halimun	D0K0a0n0	hunspell-su
 haling	D0a0k0	hunspell-su
@@ -12479,6 +12503,7 @@ haranggasu		hunspell-su
 haranghangsu		hunspell-su
 harashas		hunspell-su
 harayhay		hunspell-su
+Hardjadinata		manual	Sanusi Hardjadinata
 haré	k0	hunspell-su
 haré-haré		sacadibrata	lemma
 hareb		hunspell-su
@@ -12638,6 +12663,9 @@ hayoh		hunspell-su
 hayu	S0n0	hunspell-su
 hayua		hunspell-su
 hayuh		hunspell-su
+Hazrumi		manual	variant
+Hazrummy		manual	variant
+Hazrumy		manual	Andika Hazrumy
 ha’at		sacadibrata	lemma
 hb		hunspell-su
 he		hunspell-su
@@ -12775,6 +12803,7 @@ héroisme		hunspell-su
 hérong		hunspell-su
 héroy	a0e0n0	hunspell-su
 heruk		hunspell-su
+Heryawan		manual	Ahmad Heryawan
 hes		hunspell-su
 hes-hes		hunspell-su
 hésé	D0K0S0a0e0k0n0	hunspell-su
@@ -13454,7 +13483,7 @@ indonésia	D0K0M0S0a0k0n0	hunspell-su
 indra		hunspell-su
 indrabhawana		hunspell-su
 indraloka		hunspell-su
-indramayu		hunspell-su
+Indramayu	Kc	manual	nomina; kabupatén/kota
 indrasuta		hunspell-su
 indriya		hunspell-su
 induing		hunspell-su
@@ -13642,7 +13671,7 @@ iraha	PIe0n0	hunspell-su
 irama	D0S0n0	hunspell-su
 irang-irang		hunspell-su
 irateun		hunspell-su
-irawan		hunspell-su
+Irawan		manual	Nata Irawan
 irén	a0	hunspell-su
 ireng		hunspell-su
 ireug	K0a0	hunspell-su
@@ -13688,7 +13717,7 @@ iskrup		hunspell-su
 islam	D0K0M0P0a0k0n0	hunspell-su
 Islamboul		sacadibrata	sublema
 islamiyyah		hunspell-su
-ismail		hunspell-su
+Ismail		manual	Ismail
 ismun		hunspell-su
 isnain		hunspell-su
 iso		hunspell-su
@@ -14232,6 +14261,7 @@ jati	K0S0a0n0	hunspell-su
 jatim		hunspell-su
 jatinangor		hunspell-su
 jatingarang		hunspell-su
+Jatipermana		manual	Hatta Jatipermana
 jatmika		hunspell-su
 jatna		hunspell-su
 jatnika	D0K0a0k0n0	hunspell-su
@@ -14248,7 +14278,8 @@ jauhkeun	k0	hunspell-su
 jauhna	n0	hunspell-su
 jaul		hunspell-su
 jaura		hunspell-su
-jawa	K0S0a0e0k0n0	hunspell-su
+Jawa		manual	province component
+Jawa Barat	Kc	manual	province name; no morphological split
 jawab	D0K0PIa0e0k0n0	hunspell-su
 jawaban	a0	hunspell-su
 jawadah		hunspell-su
@@ -14368,6 +14399,7 @@ jéh		hunspell-su
 jehjer		hunspell-su
 jejak		hunspell-su
 jejam		hunspell-su
+Jeje		manual	Jeje Ritchie Ismail
 jéjébéngan		hunspell-su
 jéjébér		hunspell-su
 jejeblogan		sacadibrata	sublema
@@ -15260,7 +15292,29 @@ kabuli	D0k0	hunspell-su
 kabulusan		sacadibrata	sublema
 kabungbuahan		hunspell-su
 kabungbulengan		sacadibrata	sublema
-kabupatén	S0n0	hunspell-su
+kabupatén		manual	regency; é taling
+Kabupatén Bandung	Kc	manual	nomina; kabupatén/kota
+Kabupatén Bandung Barat	Kc	manual	nomina; kabupatén/kota
+Kabupatén Bekasi	Kc	manual	nomina; kabupatén/kota
+Kabupatén Bogor	Kc	manual	nomina; kabupatén/kota
+Kabupatén Ciamis	Kc	manual	nomina; kabupatén/kota
+Kabupatén Cianjur	Kc	manual	nomina; kabupatén/kota
+Kabupatén Cirebon	Kc	manual	nomina; kabupatén/kota
+Kabupatén Garut	Kc	manual	nomina; kabupatén/kota
+Kabupatén Indramayu	Kc	manual	nomina; kabupatén/kota
+Kabupatén Karawang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Kuningan	Kc	manual	nomina; kabupatén/kota
+Kabupatén Lebak	Kc	manual	nomina; kabupatén/kota
+Kabupatén Majalengka	Kc	manual	nomina; kabupatén/kota
+Kabupatén Pandeglang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Pangandaran	Kc	manual	nomina; kabupatén/kota
+Kabupatén Purwakarta	Kc	manual	nomina; kabupatén/kota
+Kabupatén Serang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Subang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Sukabumi	Kc	manual	nomina; kabupatén/kota
+Kabupatén Sumedang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Tangerang	Kc	manual	nomina; kabupatén/kota
+Kabupatén Tasikmalaya	Kc	manual	nomina; kabupatén/kota
 kabupatian		sacadibrata	sublema
 kabur	K0P0a0k0n0	hunspell-su
 kaburitnakeun		sacadibrata	sublema
@@ -15326,6 +15380,7 @@ kacinta	PI	hunspell-su
 kacip	M0	hunspell-su
 kacipta		sacadibrata	sublema
 kacir	P0	hunspell-su
+Kacirebonan	Kc	manual	Cirebon sultanate branch
 kaciri		sacadibrata	sublema
 kacirina	n0	hunspell-su
 kaciwit		sacadibrata	sublema
@@ -15888,7 +15943,7 @@ kameumeut		sacadibrata	sublema
 kameuti		hunspell-su
 kami	K0a0n0	hunspell-su
 kamidi		sacadibrata	sublema
-kamil	a0	hunspell-su
+Kamil		manual	Ridwan Kamil
 kamilik		sacadibrata	sublema
 kamir		hunspell-su
 kamis		hunspell-su
@@ -16238,6 +16293,7 @@ kapongpongan		sacadibrata	sublema
 kapopoh		hunspell-su
 kapopohokeun		hunspell-su
 kaprabon	a0n0	hunspell-su
+Kaprabonan	Kc	manual	Cirebon sultanate branch
 kaprah	K0a0n0	hunspell-su
 kaprak		hunspell-su
 kapratiwian		hunspell-su
@@ -16276,7 +16332,13 @@ karah	S0	hunspell-su
 karaha	a0	hunspell-su
 karahayuan		sacadibrata	sublema
 karait		hunspell-su
-karajaan	a0n0	hunspell-su
+Karajaan	Kc	manual	kingdom marker; Karajaan X and X
+Karajaan Cirebon	Kc	manual	nomina / karajaan full name; no morphological split
+Karajaan Galuh	Kc	manual	nomina / karajaan full name; no morphological split
+Karajaan Pajajaran	Kc	manual	nomina / karajaan full name; no morphological split
+Karajaan Sumedang Larang	Kc	manual	nomina / karajaan full name; no morphological split
+Karajaan Sunda	Kc	manual	nomina / karajaan full name; no morphological split
+Karajaan Tarumanagara	Kc	manual	nomina / karajaan full name; no morphological split
 karajinan		sacadibrata	sublema
 karak	K0	hunspell-su
 karakal		hunspell-su
@@ -16337,7 +16399,7 @@ karatuan		sacadibrata	sublema
 karaus		hunspell-su
 karawaci		hunspell-su
 karawak		hunspell-su
-karawang	D0	hunspell-su
+Karawang	Kc	manual	nomina; kabupatén/kota
 karawasa		hunspell-su
 karawéa		hunspell-su
 karawin	D0k0	hunspell-su
@@ -16456,6 +16518,7 @@ karman		hunspell-su
 karna		hunspell-su
 karnaval		hunspell-su
 karniem		hunspell-su
+Karno		manual	Rano Karno
 karo		hunspell-su
 karo-karo		sacadibrata	sublema
 karocéak		hunspell-su
@@ -16608,7 +16671,7 @@ kasengsem		sacadibrata	sublema
 kasengsrem	n0	hunspell-su
 kasép	K0PIa0e0n0	hunspell-su
 kasepuh		hunspell-su
-kasepuhan		sacadibrata	sublema
+Kasepuhan	Kc	manual	Cirebon sultanate branch
 kasérab		hunspell-su
 kaseregepan		hunspell-su
 kasereseban		hunspell-su
@@ -16682,6 +16745,9 @@ kasuistik		hunspell-su
 kasuka	PIe0	hunspell-su
 kasukaan		sacadibrata	sublema
 kasukingkian		hunspell-su
+Kasultanan	Kc	manual	sultanate marker; Kasultanan X and X
+Kasultanan Banten	Kc	manual	nomina / kasultanan full name; no morphological split
+Kasultanan Cirebon	Kc	manual	nomina / kasultanan full name; no morphological split
 kasumba		hunspell-su
 kasundaan		sacadibrata	sublema
 kasungka		hunspell-su
@@ -16892,7 +16958,7 @@ kawak	a0	hunspell-su
 kawal	D0a0	hunspell-su
 kawalahan		sacadibrata	sublema
 kawalat		local	legacy local list
-kawali	S0	hunspell-su
+Kawali	Kc	manual	ancient capital / kingdom site
 kawalian		sacadibrata	sublema
 kawaliwaja		hunspell-su
 kawalon		sacadibrata	lemma
@@ -17003,6 +17069,7 @@ kebon		hunspell-su
 kebuk		hunspell-su
 kebul	M0	hunspell-su
 kebut	M0	hunspell-su
+Kecamatan		manual	district
 kecap	S0	hunspell-su
 kécap		hunspell-su
 kecebek		hunspell-su
@@ -17389,6 +17456,7 @@ kencréng	D0a0	hunspell-su
 kencring	M0k0	hunspell-su
 kencur		hunspell-su
 kendal		hunspell-su
+Kendan	Kc	manual	ancient kingdom
 kendang	D0M0S0a0k0	hunspell-su
 kéndang		hunspell-su
 kendat	n0	hunspell-su
@@ -17635,6 +17703,7 @@ kerta	K0M0a0n0	hunspell-su
 kertas	M0a0n0	hunspell-su
 kerteuy		hunspell-su
 kerti		hunspell-su
+Kertohadikusumo		manual	Sutardjo Kertohadikusumo
 kerud		hunspell-su
 keruk	D0K0M0a0	hunspell-su
 kerun		hunspell-su
@@ -18623,7 +18692,20 @@ kosréng	D0M0k0	hunspell-su
 kosta		hunspell-su
 kostim	S0n0	hunspell-su
 kostum		hunspell-su
-kota	M0P0S0a0k0	hunspell-su
+kota		manual	city
+Kota Bandung	Kc	manual	nomina; kabupatén/kota
+Kota Banjar	Kc	manual	nomina; kabupatén/kota
+Kota Bekasi	Kc	manual	nomina; kabupatén/kota
+Kota Bogor	Kc	manual	nomina; kabupatén/kota
+Kota Cilegon	Kc	manual	nomina; kabupatén/kota
+Kota Cimahi	Kc	manual	nomina; kabupatén/kota
+Kota Cirebon	Kc	manual	nomina; kabupatén/kota
+Kota Depok	Kc	manual	nomina; kabupatén/kota
+Kota Serang	Kc	manual	nomina; kabupatén/kota
+Kota Sukabumi	Kc	manual	nomina; kabupatén/kota
+Kota Tangerang	Kc	manual	nomina; kabupatén/kota
+Kota Tangerang Selatan	Kc	manual	nomina; kabupatén/kota
+Kota Tasikmalaya	Kc	manual	nomina; kabupatén/kota
 kotak	D0M0S0a0n0	hunspell-su
 kotak-kotak		sacadibrata	sublema
 kotakan		sacadibrata	sublema
@@ -19088,6 +19170,7 @@ kumusut		hunspell-su
 kumuut		hunspell-su
 kun		hunspell-su
 kuna	n0	hunspell-su
+Kunaefi		manual	Aang Kunaefi
 kunang	S0a0	hunspell-su
 kunang-kunang		sacadibrata	lemma
 kuncantang		hunspell-su
@@ -19119,7 +19202,7 @@ kungna		hunspell-su
 kungsi	n0	hunspell-su
 kuniang		hunspell-su
 kuning	a0	hunspell-su
-kuningan	k0n0	hunspell-su
+Kuningan	Kc	manual	nomina; kabupatén/kota
 kuningansari		sacadibrata	sublema
 kunir	K0	hunspell-su
 kunjal	D0a0	hunspell-su
@@ -19277,6 +19360,7 @@ kusruk	D0M0T0k0	hunspell-su
 kusta		hunspell-su
 kusuma		hunspell-su
 kusumah	M0n0	hunspell-su
+Kusumahdilaga		manual	Kusumahdilaga
 kusut	K0M0P0a0n0	hunspell-su
 kusuwal		hunspell-su
 kusuwel		hunspell-su
@@ -19745,7 +19829,7 @@ lar-lur		hunspell-su
 lara	K0S0a0	hunspell-su
 larab		hunspell-su
 laraban		sacadibrata	sublema
-larang	D0a0n0	hunspell-su
+Larang		manual	Sumedang Larang
 larangan		sacadibrata	sublema
 larap	D0k0n0	hunspell-su
 larapan		sacadibrata	sublema
@@ -19823,7 +19907,7 @@ léat		hunspell-su
 léb		hunspell-su
 léb-léban		sacadibrata	sublema
 lebah	P0S0	hunspell-su
-lebak	S0	hunspell-su
+Lebak	Kc	manual	nomina; kabupatén/kota
 lebakeun		sacadibrata	sublema
 lebar	S0a0k0	hunspell-su
 lebaran	S0e0	hunspell-su
@@ -20782,7 +20866,7 @@ mahaméru		hunspell-su
 mahamkeun		sacadibrata	sublema
 mahanan		sacadibrata	sublema
 mahar	n0	hunspell-su
-maharaja		hunspell-su
+Maharaja	Kc	manual	maharaja title
 mahasiswa	K0a0	hunspell-su
 mahasiswi		hunspell-su
 mahat	k0	hunspell-su
@@ -20826,6 +20910,7 @@ majad		hunspell-su
 majah		hunspell-su
 majaji		hunspell-su
 majalah		hunspell-su
+Majalengka	Kc	manual	nomina; kabupatén/kota
 majang	P0a0	hunspell-su
 majapait		hunspell-su
 majar		sacadibrata	sublema
@@ -21298,6 +21383,7 @@ maroyok	a0	hunspell-su
 marta		sacadibrata	lemma
 martabak		hunspell-su
 martabat		hunspell-su
+Martanegara		manual	Martanegara
 martil		hunspell-su
 maru		hunspell-su
 maruat	D0	hunspell-su
@@ -21336,9 +21422,11 @@ masantrénkeun		sacadibrata	sublema
 masar		sacadibrata	sublema
 masarakat		hunspell-su
 masbok		hunspell-su
+Masduki		manual	Mohammad Masduki
 maséaan		sacadibrata	sublema
 maséakeun		sacadibrata	sublema
 masékon		sacadibrata	sublema
+Mashudi	Kc	manual	governor
 mashur		hunspell-su
 masi	a0	hunspell-su
 masiat		hunspell-su
@@ -21370,6 +21458,7 @@ mastaka		hunspell-su
 mastar		hunspell-su
 masti	P0k0	hunspell-su
 mastikeun		sacadibrata	sublema
+Masturi		manual	Anumerta Masturi
 mas’alah		sacadibrata	lemma
 mata	a0n0	hunspell-su
 mata-mata		sacadibrata	sublema
@@ -21591,6 +21680,7 @@ melung		hunspell-su
 mémang		hunspell-su
 mematuk		sacadibrata	sublema
 mémé		hunspell-su
+Méméd		manual	proper name; é taling
 memedi		hunspell-su
 méméh		hunspell-su
 mémén	D0a0	hunspell-su
@@ -21598,6 +21688,7 @@ méménakanan		sacadibrata	sublema
 memendekan		hunspell-su
 memeniran		hunspell-su
 méménta		sacadibrata	sublema
+Memet		manual	Yogie Suardi Memet
 memetot		hunspell-su
 mempan		hunspell-su
 mempelem		hunspell-su
@@ -22542,6 +22633,7 @@ mukimin		hunspell-su
 muklis		hunspell-su
 mukpruk	P0a0	hunspell-su
 mukrim		hunspell-su
+Muktabar		manual	Al Muktabar
 mukti	K0P0a0k0	hunspell-su
 muktisari		hunspell-su
 mukukung		sacadibrata	lemma
@@ -22581,6 +22673,7 @@ muluntu		hunspell-su
 mulus	K0S0a0k0n0	hunspell-su
 mulut	a0	hunspell-su
 mulya	D0K0PIa0e0k0n0	hunspell-su
+Mulyadi		manual	Dedi Mulyadi
 mumbul	n0	hunspell-su
 mumin		hunspell-su
 muminat		hunspell-su
@@ -22599,6 +22692,7 @@ munafik		hunspell-su
 munah	P0a0k0	hunspell-su
 munahan		sacadibrata	sublema
 munajat	n0	hunspell-su
+Munandar		manual	Djoko Munandar
 munapék	K0a0	hunspell-su
 munara	n0	hunspell-su
 munasabah	K0a0n0	hunspell-su
@@ -22721,6 +22815,7 @@ murbén		hunspell-su
 murbéng		hunspell-su
 murbéy		hunspell-su
 murda		hunspell-su
+Murdjani	Kc	manual	governor
 mureleng		sacadibrata	sublema
 murengked	k0	hunspell-su
 mureun		hunspell-su
@@ -23261,6 +23356,7 @@ nasionalisasikeun		hunspell-su
 nasionalisme		hunspell-su
 naskah	S0a0n0	hunspell-su
 nasrani		hunspell-su
+Nasser		manual	Dadang M Nasser
 nastiti	K0a0	hunspell-su
 nasuha		hunspell-su
 nasution		hunspell-su
@@ -23271,6 +23367,7 @@ natah		sacadibrata	sublema
 natahar		hunspell-su
 natakeun		sacadibrata	sublema
 nataku		hunspell-su
+Natakusumah		manual	Achmad Dimyati Natakusumah
 natal	a0	hunspell-su
 natalis		hunspell-su
 natambuh		hunspell-su
@@ -27352,6 +27449,7 @@ nurbuat		hunspell-su
 nurbuatna		hunspell-su
 nurgaha		hunspell-su
 nuriah		hunspell-su
+Nuriana		manual	R Nuriana
 nurih		sacadibrata	sublema
 nuruban		sacadibrata	sublema
 nurubcupu		hunspell-su
@@ -29088,7 +29186,7 @@ paiteun		hunspell-su
 paitna	n0	hunspell-su
 pajagalan		local	legacy local list
 pajah	k0n0	hunspell-su
-Pajajaran		sacadibrata	sublema
+Pajajaran	Kc	manual	nomina / karajaan name; no morphological split
 pajak		hunspell-su
 pajanaan		sacadibrata	sublema
 pajang	D0K0M0P0S0a0k0n0	hunspell-su
@@ -29165,7 +29263,8 @@ paktor		hunspell-su
 paktori		hunspell-su
 paktur		hunspell-su
 paku		hunspell-su
-Pakuan		sacadibrata	sublema
+Pakuan		manual	Pakuan Pajajaran component
+Pakuan Pajajaran	Kc	manual	nomina / karajaan full name; no morphological split
 pakucrut		sacadibrata	lemma
 pakuis		sacadibrata	lemma
 pakulian		sacadibrata	sublema
@@ -29502,6 +29601,7 @@ pandaringan		hunspell-su
 pandawa		hunspell-su
 panday	P0a0	hunspell-su
 pandé	M0P0k0	hunspell-su
+Pandeglang	Kc	manual	nomina; kabupatén/kota
 pandékar		hunspell-su
 pandemi		local	legacy local list
 pandeng		hunspell-su
@@ -29582,6 +29682,7 @@ pangampih		sacadibrata	sublema
 pangampura		local	legacy local list
 pangan		hunspell-su
 pangancikan		sacadibrata	sublema
+Pangandaran	Kc	manual	nomina; kabupatén/kota
 pangandika		sacadibrata	sublema
 panganggeusan		sacadibrata	sublema
 panganggo		sacadibrata	sublema
@@ -29660,7 +29761,7 @@ pangemilan		hunspell-su
 pangenyotan		hunspell-su
 pangepuk		hunspell-su
 panger		hunspell-su
-pangéran	K0PNS0a0n0	hunspell-su
+Pangéran	Kc	manual	prince title; é taling
 pangéré		sacadibrata	sublema
 pangeret		hunspell-su
 pangérétan		sacadibrata	sublema
@@ -29855,6 +29956,7 @@ panitia	K0a0n0	hunspell-su
 panitih	D0a0	hunspell-su
 panitra		hunspell-su
 panjak	D0M0a0n0	hunspell-su
+Panjalu	Kc	manual	ancient kingdom
 panjang		hunspell-su
 panjang-punjung		sacadibrata	lemma
 panjara	D0K0M0k0n0	hunspell-su
@@ -30706,7 +30808,7 @@ pélah		hunspell-su
 pelajaran		hunspell-su
 pelak	D0M0a0k0n0	hunspell-su
 pelakan	e0	hunspell-su
-pelaksana		hunspell-su
+pelaksana		manual	proper office title
 pelampung		hunspell-su
 pélan		hunspell-su
 pelanduk		hunspell-su
@@ -30883,6 +30985,7 @@ pengpet	D0K0M0a0	hunspell-su
 péni		hunspell-su
 pénisilin		hunspell-su
 penit		hunspell-su
+Penjabat		manual	proper office title
 penjahat	n0	hunspell-su
 penjekul	M0	hunspell-su
 pénjol		hunspell-su
@@ -31209,6 +31312,7 @@ pet		hunspell-su
 peta	M0	hunspell-su
 péta		hunspell-su
 petag		hunspell-su
+Petahana		manual	proper office title
 petak		hunspell-su
 pétak	M0a0n0	hunspell-su
 pétangan		hunspell-su
@@ -31993,7 +32097,8 @@ pp-ss		hunspell-su
 pra		hunspell-su
 praba		hunspell-su
 prabawa		hunspell-su
-prabu	K0a0n0	hunspell-su
+Prabu	Kc	manual	king title
+Prabu Siliwangi	Kc	manual	nomina / raja full name; no morphological split
 pracandra		hunspell-su
 pracaya		hunspell-su
 pracéka		hunspell-su
@@ -32508,6 +32613,8 @@ purwaka		hunspell-su
 purwakala		hunspell-su
 purwakanta		hunspell-su
 purwakanti	D0M0n0	hunspell-su
+Purwakarta	Kc	manual	nomina; kabupatén/kota
+Purwanegara		manual	Solihin Gautama Purwanegara
 pus		hunspell-su
 pusa		hunspell-su
 pusaka	D0K0M0a0n0	hunspell-su
@@ -32687,7 +32794,7 @@ rahwana		hunspell-su
 rai		hunspell-su
 raian		sacadibrata	sublema
 rail		sacadibrata	sublema
-raja	D0K0P0PIa0e0k0n0	hunspell-su
+Raja	Kc	manual	king title
 rajab	a0	hunspell-su
 rajabanda		hunspell-su
 rajabrana		hunspell-su
@@ -32937,6 +33044,7 @@ ranji	K0P0	hunspell-su
 ranjing	D0K0a0k0	hunspell-su
 ranjug	D0a0k0	hunspell-su
 rannya		hunspell-su
+Rano		manual	Rano Karno
 ransel		hunspell-su
 rantab		hunspell-su
 rantang	D0K0S0a0	hunspell-su
@@ -33094,7 +33202,7 @@ ratnajuita		hunspell-su
 ratok		hunspell-su
 raton	K0a0n0	hunspell-su
 ratri		hunspell-su
-ratu	D0K0PIa0e0n0	hunspell-su
+Ratu	Kc	manual	queen title
 ratug		hunspell-su
 ratum		hunspell-su
 ratuning		sacadibrata	sublema
@@ -33910,6 +34018,7 @@ risiko		hunspell-su
 rispis		hunspell-su
 rit		hunspell-su
 ritam		hunspell-su
+Ritchie		manual	Ritchie Ismail
 ritme		hunspell-su
 ritmis		hunspell-su
 ritual		hunspell-su
@@ -34836,6 +34945,7 @@ salajer		sacadibrata	sublema
 salajér		local	legacy local list
 salak	S0a0	hunspell-su
 salaka		hunspell-su
+Salakanagara	Kc	manual	ancient kingdom
 salakat		hunspell-su
 salakat-sélékét		sacadibrata	lemma
 salakay	S0a0	hunspell-su
@@ -35371,7 +35481,7 @@ santun	K0a0n0	hunspell-su
 santung		hunspell-su
 sanu	n0	hunspell-su
 sanubari	n0	hunspell-su
-sanusi	n0	hunspell-su
+Sanusi		manual	Sanusi Hardjadinata
 saom		hunspell-su
 saons		hunspell-su
 saos	D0a0	hunspell-su
@@ -35858,6 +35968,7 @@ saumur-umur		sacadibrata	sublema
 saung		hunspell-su
 saung-saung		hunspell-su
 saungan	a0	hunspell-su
+Saunggalah	Kc	manual	ancient capital / kingdom site
 saungna		hunspell-su
 sauntung		sacadibrata	sublema
 saur		hunspell-su
@@ -36121,6 +36232,7 @@ selap	D0K0M0P0S0T0a0e0k0	hunspell-su
 selar		hunspell-su
 selarong		hunspell-su
 selat	a0	hunspell-su
+Selatan	Kc	manual	proper noun
 selé	D0M0a0n0	hunspell-su
 selebaran		hunspell-su
 seleber	M0	hunspell-su
@@ -36455,7 +36567,7 @@ serahan	a0	hunspell-su
 séraheun	e0	hunspell-su
 sérahna		sacadibrata	sublema
 serak	a0	hunspell-su
-serang	D0K0M0a0	hunspell-su
+Serang	Kc	manual	nomina; kabupatén/kota
 sérang	D0K0M0P0a0k0n0	hunspell-su
 serat	D0K0M0a0k0n0	hunspell-su
 seratan		sacadibrata	sublema
@@ -36637,6 +36749,7 @@ setéreu		hunspell-su
 setéril	D0	hunspell-su
 setérling		hunspell-su
 setia		hunspell-su
+Setiawan		manual	Danny Setiawan / Erwan Setiawan
 setidio		hunspell-su
 setik		hunspell-su
 setil		hunspell-su
@@ -36746,10 +36859,12 @@ seuweu	D0a0k0n0	hunspell-su
 séwa	D0K0M0a0e0k0n0	hunspell-su
 séwaan		sacadibrata	sublema
 sewak		hunspell-su
+Sewaka		manual	R Mas Sewaka / R Mas Sewara
 séwaka		hunspell-su
 séwakeuneun		sacadibrata	sublema
 séwang	a0	hunspell-su
 séwang-séwang		sacadibrata	sublema
+Sewara		manual	R Mas Sewara
 sewéh	S0	hunspell-su
 sewék		hunspell-su
 seweng	n0	hunspell-su
@@ -36913,7 +37028,7 @@ silipi		hunspell-su
 silipikaboga		hunspell-su
 silir	K0k0	hunspell-su
 silisib		hunspell-su
-siliwangi		hunspell-su
+Siliwangi	Kc	manual	nomina / raja name; no morphological split
 siliwir		hunspell-su
 silo	e0n0	hunspell-su
 siloka	D0a0k0	hunspell-su
@@ -37204,6 +37319,7 @@ soang	a0	hunspell-su
 soanten	a0n0	hunspell-su
 soara	D0M0k0n0	hunspell-su
 soba		hunspell-su
+Sobarna		manual	Obar Sobarna
 sobat	D0K0M0P0PIS0a0e0k0n0	hunspell-su
 sobék		hunspell-su
 sobong		hunspell-su
@@ -37272,6 +37388,7 @@ soléng	a0	hunspell-su
 soléngkrah	P0	hunspell-su
 soléngkrang	P0	hunspell-su
 solidér		hunspell-su
+Solihin		manual	Solihin Gautama Purwanegara
 solo		hunspell-su
 solobong	D0M0S0a0n0	hunspell-su
 solodok		hunspell-su
@@ -37330,6 +37447,7 @@ songsoéng		hunspell-su
 songsong	a0	hunspell-su
 songsorot		hunspell-su
 songsrong	M0	hunspell-su
+Soni		manual	Andra Soni
 sono	K0S0a0e0	hunspell-su
 sonokembang		hunspell-su
 sontak		hunspell-su
@@ -37462,7 +37580,8 @@ Srani		sacadibrata	sublema
 srek		hunspell-su
 srék		hunspell-su
 srengga		hunspell-su
-sri		hunspell-su
+Sri	Kc	manual	honorific
+Sri Baduga Maharaja	Kc	manual	nomina / raja full name; no morphological split
 srigading		hunspell-su
 sriganti		hunspell-su
 srigati		hunspell-su
@@ -37538,7 +37657,7 @@ subadra		hunspell-su
 subaha		hunspell-su
 subak		hunspell-su
 subal	D0	hunspell-su
-subang		hunspell-su
+Subang	Kc	manual	nomina; kabupatén/kota
 subasita		hunspell-su
 subat		hunspell-su
 subaya		hunspell-su
@@ -37598,6 +37717,7 @@ sujud	D0a0k0	hunspell-su
 sujudan	a0	hunspell-su
 suk-sek		hunspell-su
 suka	D0K0S0a0e0k0n0	hunspell-su
+Sukabumi	Kc	manual	nomina; kabupatén/kota
 sukalilah		hunspell-su
 sukalillahtaalla		hunspell-su
 sukan	P0a0n0	hunspell-su
@@ -37653,7 +37773,7 @@ sulikat	M0	hunspell-su
 suling	D0K0M0a0	hunspell-su
 sulit	K0M0a0k0n0	hunspell-su
 suliwer	P0	hunspell-su
-sultan		hunspell-su
+Sultan	Kc	manual	sultan title
 suluduk		hunspell-su
 suluh	k0	hunspell-su
 suluk		hunspell-su
@@ -37667,6 +37787,7 @@ suma		hunspell-su
 suma'ah		hunspell-su
 sumadaya		hunspell-su
 sumadét		hunspell-su
+Sumadipradja		manual	Sumadipradja
 sumaér		sacadibrata	sublema
 sumakti		sacadibrata	sublema
 sumamar		hunspell-su
@@ -37676,7 +37797,7 @@ sumanget		hunspell-su
 sumangga	M0	hunspell-su
 sumanggup		sacadibrata	sublema
 sumanta		hunspell-su
-sumantri		sacadibrata	sublema
+Sumantri		manual	Lily Sumantri
 sumaré		sacadibrata	sublema
 sumarsana		hunspell-su
 sumarta		hunspell-su
@@ -37699,6 +37820,8 @@ sumbu		hunspell-su
 sumbul		hunspell-su
 suméah		hunspell-su
 sumeblak		sacadibrata	sublema
+Sumedang	Kc	manual	nomina; kabupatén/kota
+Sumedang Larang	Kc	manual	nomina / karajaan name; no morphological split
 sumedot		hunspell-su
 sumegruk		sacadibrata	sublema
 sumeja		sacadibrata	sublema
@@ -37738,7 +37861,7 @@ sumur	K0S0a0k0	hunspell-su
 sum’ah		sacadibrata	sublema
 sun		hunspell-su
 sunah	D0M0k0	hunspell-su
-sunan		hunspell-su
+Sunan	Kc	manual	wali sanga / sultan title
 sunat	D0a0	hunspell-su
 sunatan	a0	hunspell-su
 sunda	D0K0M0a0k0n0	hunspell-su
@@ -37824,6 +37947,7 @@ supna	n0	hunspell-su
 supraba		hunspell-su
 supraségméntal		hunspell-su
 supratman		hunspell-su
+Supriatna		manual	Dadang Supriatna
 supsidi		hunspell-su
 supyan		hunspell-su
 sur		hunspell-su
@@ -37862,6 +37986,7 @@ suri	a0	hunspell-su
 suria		hunspell-su
 suriab	P0	hunspell-su
 suriah		hunspell-su
+Suriaputra		manual	Suriaputra
 surilam	D0K0M0	hunspell-su
 surili		hunspell-su
 surilit		hunspell-su
@@ -37932,6 +38057,7 @@ susut	D0M0T0a0k0	hunspell-su
 sut		hunspell-su
 suta		hunspell-su
 sutan		hunspell-su
+Sutardjo		manual	Sutardjo Kertohadikusumo
 suten		hunspell-su
 suti		hunspell-su
 sutijah		hunspell-su
@@ -38422,6 +38548,8 @@ tangarakeun	k0	hunspell-su
 tangari		hunspell-su
 tangéh	n0	hunspell-su
 tangén	K0M0a0e0k0n0	hunspell-su
+Tangerang	Kc	manual	nomina; kabupatén/kota
+Tangerang Selatan	Kc	manual	nomina; kabupatén/kota
 tangga	n0	hunspell-su
 tanggah	D0M0a0k0	hunspell-su
 tanggahan	a0	hunspell-su
@@ -38752,7 +38880,7 @@ tarujun		hunspell-su
 taruk		hunspell-su
 taruka		hunspell-su
 tarum		hunspell-su
-Tarumanagara		sacadibrata	sublema
+Tarumanagara	Kc	manual	ancient kingdom
 tarumpah		hunspell-su
 taruna		sacadibrata	lemma
 tarung		hunspell-su
@@ -38765,6 +38893,7 @@ tasblang		hunspell-su
 tasdid		hunspell-su
 tasdik		hunspell-su
 tasik		hunspell-su
+Tasikmalaya	Kc	manual	nomina; kabupatén/kota
 tasjid		hunspell-su
 tasma		hunspell-su
 tasripan		hunspell-su
@@ -38930,7 +39059,6 @@ tegor		hunspell-su
 tegtegan		sacadibrata	sublema
 tégtog		hunspell-su
 teguh	K0a0	hunspell-su
-teh		manual	particle variant
 téh		hunspell-su
 téhér		hunspell-su
 téhnik		hunspell-su
@@ -39009,6 +39137,7 @@ temblog		local	legacy local list
 témblog		hunspell-su
 tembok		sacadibrata	sublema
 témbok		hunspell-su
+Tembong		manual	Tembong Agung
 témbong	K0P0a0	hunspell-su
 tembrak	M0	hunspell-su
 témbrés	M0	hunspell-su
@@ -40423,6 +40552,7 @@ uceng		hunspell-su
 uci		hunspell-su
 ucing	M0a0e0n0	hunspell-su
 ucit		hunspell-su
+Ucok		manual	Ucok Abdulrauf
 ucrit		hunspell-su
 ucu		hunspell-su
 ucul	D0M0a0n0	hunspell-su
@@ -41041,6 +41171,7 @@ wahanten		hunspell-su
 wahdat	K0a0	hunspell-su
 wahél		hunspell-su
 wahid		hunspell-su
+Wahidin		manual	Wahidin Halim
 wahis		hunspell-su
 wahon		hunspell-su
 wahwal		hunspell-su
@@ -41064,7 +41195,7 @@ waka		hunspell-su
 wakap	D0k0	hunspell-su
 wakca	D0PIS0e0k0n0	hunspell-su
 waker		hunspell-su
-wakil	D0K0PIa0e0k0n0	hunspell-su
+wakil		manual	proper office title
 wakilan	k0	hunspell-su
 wakop		hunspell-su
 waktos	K0a0n0	hunspell-su
@@ -41105,7 +41236,7 @@ wales	D0a0n0	hunspell-su
 walés		sacadibrata	sublema
 walét		hunspell-su
 walhasil		hunspell-su
-wali	D0K0PIa0e0n0	hunspell-su
+wali		manual	proper office title
 walianeun		sacadibrata	sublema
 walik		hunspell-su
 walikambing		hunspell-su
@@ -41527,9 +41658,11 @@ winih	P0a0	hunspell-su
 wios	S0n0	hunspell-su
 wira	n0	hunspell-su
 wiracarita		hunspell-su
+Wiradiputra		manual	Wiradiputra
 wirahma	a0n0	hunspell-su
 wirahmana	n0	hunspell-su
 wirama		hunspell-su
+Wiranatakusumah		manual	Wiranatakusumah
 wirang	K0PIa0e0k0	hunspell-su
 wirangrong		hunspell-su
 wiraos	D0	hunspell-su
@@ -41733,6 +41866,7 @@ yodieum		hunspell-su
 yoga		hunspell-su
 yogi	S0a0k0	hunspell-su
 yogia		hunspell-su
+Yogie		manual	Yogie Suardi Memet
 yogya	S0n0	hunspell-su
 yohanah		hunspell-su
 yojana		hunspell-su

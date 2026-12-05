@@ -24,6 +24,10 @@ FLAG long
 CIRCUMFIX A1
 # Word types that cannot stand alone without affixes
 NEEDAFFIX A2
+# Explicitly forbidden forms (block generated false positives)
+FORBIDDENWORD Fx
+# Keep casing exactly as written in dictionary; lowercase proper names invalid
+KEEPCASE Kc
 
 # ==========================================
 # PREFIXES AND CIRCUMFIXES

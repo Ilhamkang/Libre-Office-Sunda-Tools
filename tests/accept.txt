@@ -29,7 +29,6 @@ komo
 waé
 wae
 téh
-teh
 mah
 ogé
 deui
@@ -171,3 +170,4 @@ petétan
 karejut
 saéran
 teka-teka
+ngéling

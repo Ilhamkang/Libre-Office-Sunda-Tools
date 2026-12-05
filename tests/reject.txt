@@ -22,3 +22,5 @@ pidahar
 sadahar
 pigeulis
 sageulis
+# unaccented teh; correct form is téh
+teh

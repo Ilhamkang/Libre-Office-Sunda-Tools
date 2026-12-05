@@ -72,7 +72,7 @@ FLAG_ADDITIONS: dict[str, str] = {
     "lucu": "Q3",           # pikalucueun
     "cinta": "Q1",          # pikacinta, dipikacinta, mikacinta
     "indung": "R1",         # piindung, dipiindung, kapiindung
-    "éling": "R1",          # piéling, dipiéling, kapiéling
+    "éling": "M0R1",        # ngéling; piéling, dipiéling, kapiéling
     "alus": "P8",           # pangalusna
     "bedah": "M1",          # ngabedah
     "barak": "M1",          # ngabarak
@@ -93,7 +93,6 @@ FLAG_ADDITIONS: dict[str, str] = {
 # list small and reviewable; large additions belong in a separate dataset.
 MANUAL_ENTRIES: dict[str, tuple[str, str]] = {
     "wae": ("", "particle variant"),
-    "teh": ("", "particle variant"),
     "kituna": ("", "word"),
     "pikahareun": ("", "word"),
     "ngabédakeun": ("", "exact derived form"),
@@ -108,6 +107,184 @@ MANUAL_ENTRIES: dict[str, tuple[str, str]] = {
     "parahyangan": ("", "proper noun"),
     "ciamis": ("", "proper noun"),
     "parahiangan": ("", "proper noun"),
+    # Proper nouns / Sundanese spelling corrections (no push).
+    # capitalized administrative names (single-token; multiword is token-wise)
+        "Bekasi": ("", "proper noun"),
+    "Bogor": ("", "proper noun"),
+    "Ciamis": ("", "proper noun"),
+    "Cianjur": ("", "proper noun"),
+    "Cirebon": ("", "proper noun"),
+    "Garut": ("", "proper noun"),
+    "Indramayu": ("", "proper noun"),
+    "Karawang": ("", "proper noun"),
+    "Kuningan": ("", "proper noun"),
+    "Majalengka": ("", "proper noun"),
+    "Pangandaran": ("", "proper noun"),
+    "Purwakarta": ("", "proper noun"),
+    "Subang": ("", "proper noun"),
+    "Sukabumi": ("", "proper noun"),
+    "Sumedang": ("", "proper noun"),
+    "Tasikmalaya": ("", "proper noun"),
+    "Banjar": ("", "proper noun"),
+    "Cimahi": ("", "proper noun"),
+    "Depok": ("", "proper noun"),
+    "Lebak": ("", "proper noun"),
+    "Pandeglang": ("", "proper noun"),
+    "Serang": ("", "proper noun"),
+    "Tangerang": ("", "proper noun"),
+    "Cilegon": ("", "proper noun"),
+    "Selatan": ("", "proper noun"),
+    # Administrative / kingdom / sultanate terms.
+    # Capitalized holders seen in systematic Wikipedia/Wikidata/KPU sources.
+    "Sutardjo": ("", "Sutardjo Kertohadikusumo"), "Kertohadikusumo": ("", "Sutardjo Kertohadikusumo"),
+    "Datuk": ("", "Datuk Djamin"), "Djamin": ("", "Datuk Djamin"), "Murdjani": ("", "governor"),
+    "Sewaka": ("", "R Mas Sewaka / R Mas Sewara"), "Sewara": ("", "R Mas Sewara"), "Bratakusumah": ("", "Ukar Bratakusumah"),
+    "Sanusi": ("", "Sanusi Hardjadinata"), "Hardjadinata": ("", "Sanusi Hardjadinata"), "Gandamana": ("", "Ipik Gandamana"),
+    "Mashudi": ("", "governor"), "Solihin": ("", "Solihin Gautama Purwanegara"), "Purwanegara": ("", "Solihin Gautama Purwanegara"),
+    "Aang": ("", "Aang Kunaefi"), "Kunaefi": ("", "Aang Kunaefi"), "Yogie": ("", "Yogie Suardi Memet"), "Memet": ("", "Yogie Suardi Memet"),
+    "Nuriana": ("", "R Nuriana"), "Danny": ("", "Danny Setiawan"), "Setiawan": ("", "Danny Setiawan / Erwan Setiawan"),
+    "Heryawan": ("", "Ahmad Heryawan"), "Kamil": ("", "Ridwan Kamil"), "Mulyadi": ("", "Dedi Mulyadi"),
+    "Erwan": ("", "Erwan Setiawan"), "Dedi": ("", "Dedi Mulyadi"),
+    "Hakamuddin": ("", "Hakamuddin Djamal"), "Hakamudin": ("", "Hakamudin Djamal"), "Djamal": ("", "Djamal"), "Munandar": ("", "Djoko Munandar"), "Djoko": ("", "Djoko Munandar"),
+    "Atut": ("", "Ratu Atut Chosiyah"), "Chosiyah": ("", "Ratu Atut Chosiyah"), "Chosiyag": ("", "variant"),
+    "Masduki": ("", "Mohammad Masduki"), "Karno": ("", "Rano Karno"), "Rano": ("", "Rano Karno"),
+    "Irawan": ("", "Nata Irawan"), "Wahidin": ("", "Wahidin Halim"), "Halim": ("", "Wahidin Halim"),
+    "Andika": ("", "Andika Hazrumy"), "Hazrumy": ("", "Andika Hazrumy"), "Hazrumi": ("", "variant"), "Hazrummy": ("", "variant"),
+    "Muktabar": ("", "Al Muktabar"), "Ucok": ("", "Ucok Abdulrauf"), "Abdulrauf": ("", "Ucok Abdulrauf"),
+    "Andra": ("", "Andra Soni"), "Soni": ("", "Andra Soni"), "Achmad": ("", "Achmad Dimyati Natakusumah"), "Dimyati": ("", "Achmad Dimyati Natakusumah"), "Natakusumah": ("", "Achmad Dimyati Natakusumah"),
+    "Dadang": ("", "Dadang Supriatna"), "Supriatna": ("", "Dadang Supriatna"), "Nasser": ("", "Dadang M Nasser"),
+    "Jeje": ("", "Jeje Ritchie Ismail"), "Ritchie": ("", "Ritchie Ismail"), "Ismail": ("", "Ismail"),
+    "Wiranatakusumah": ("", "Wiranatakusumah"), "Kusumahdilaga": ("", "Kusumahdilaga"), "Martanegara": ("", "Martanegara"),
+    "Sumadipradja": ("", "Sumadipradja"), "Suriaputra": ("", "Suriaputra"), "Wiradiputra": ("", "Wiradiputra"),
+    "Méméd": ("", "Méméd Ardiwilaga; é taling"), "Ardiwilaga": ("", "Ardiwilaga"), "Anumerta": ("", "Anumerta Masturi"), "Masturi": ("", "Anumerta Masturi"),
+    "Sumantri": ("", "Lily Sumantri"), "Sobarna": ("", "Obar Sobarna"), "Jatipermana": ("", "Hatta Jatipermana"),
+    # office titles + holders; multiword titles are token-wise
+    "Bupati": ("", "proper office title"),
+    "Gubernur": ("", "proper office title"),
+    "Wali": ("", "proper office title"),
+    "Wakil": ("", "proper office title"),
+    "Penjabat": ("", "proper office title"),
+    "Pelaksana": ("", "proper office title"),
+    "Petahana": ("", "proper office title"),
+    "Salakanagara": ("", "ancient kingdom"),
+    "Kawali": ("", "ancient capital / kingdom site"),
+    "Saunggalah": ("", "ancient capital / kingdom site"),
+    "Kasepuhan": ("", "Cirebon sultanate branch"),
+    "Kacirebonan": ("", "Cirebon sultanate branch"),
+    "Kaprabonan": ("", "Cirebon sultanate branch"),
+    "Panjalu": ("", "ancient kingdom"),
+    "Kendan": ("", "ancient kingdom"),
+    "Tembong": ("", "Tembong Agung"),
+    "Larang": ("", "Sumedang Larang"),
+    "Cirebon": ("", "kingdom + city"),
+    "Sumedang": ("", "Sumedang Larang + city"),
+    "Kabupatén": ("", "regency; é taling"),
+
+    "Kota": ("", "city"),
+    "Kecamatan": ("", "district"),
+    "Barat": ("", "west component"),
+    "Banten": ("", "province / kingdom"),
+    "Jawa Barat": ("", "province name; no morphological split"),
+    "Jawa": ("", "province component"),
+    "Barat": ("", "west component"),
+
+    "Kasultanan": ("", "sultanate marker"),
+    "Kasultanan Banten": ("", "nomina / kasultanan full name; no morphological split"),
+    "Sultan": ("", "sultan title"),
+    "Sunan": ("", "wali sanga / sultan title"),
+    "Sri": ("", "honorific"),
+    "Prabu": ("", "king title"),
+    "Prabu Siliwangi": ("", "nomina / raja full name; no morphological split"),
+    "Raja": ("", "king title"),
+    "Ratu": ("", "queen title"),
+    "Pakuan": ("", "Pakuan Pajajaran component"),
+    "Pakuan Pajajaran": ("", "nomina / karajaan full name; no morphological split"),
+    "Pajajaran": ("", "nomina / karajaan name; no morphological split"),
+    "Tarumanagara": ("", "nomina / karajaan name; no morphological split"),
+    "Galuh": ("", "nomina / karajaan/place name; no morphological split"),
+    "Sumedang Larang": ("", "nomina / karajaan name; no morphological split"),
+    "Karajaan Galuh": ("", "nomina / karajaan full name; no morphological split"),
+    "Karajaan Sunda": ("", "nomina / karajaan full name; no morphological split"),
+    "Karajaan Tarumanagara": ("", "nomina / karajaan full name; no morphological split"),
+    "Karajaan Sumedang Larang": ("", "nomina / karajaan full name; no morphological split"),
+    "Karajaan Cirebon": ("", "nomina / karajaan full name; no morphological split"),
+    "Kasultanan Cirebon": ("", "nomina / kasultanan full name; no morphological split"),
+
+    "Karajaan Pajajaran": ("", "nomina / karajaan full name; no morphological split"),
+    "Siliwangi": ("", "nomina / raja name; no morphological split"),
+
+    
+    "Tarumanagara": ("", "ancient kingdom"),
+    "Baduga": ("", "Sri Baduga Maharaja component"),
+    "Sri Baduga Maharaja": ("", "nomina / raja full name; no morphological split"),
+    "Maharaja": ("", "maharaja title"),
+    "Karajaan": ("", "kingdom marker; Karajaan X and X"),
+    "Kasultanan": ("", "sultanate marker; Kasultanan X and X"),
+    "Pangéran": ("", "prince title; é taling"),
+    "Méméd": ("", "proper name; é taling"),
+    # all West Java 27 + Banten 8 names as nomina; multiword no affix.
+    "Kabupatén Bandung": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Bandung Barat": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Bekasi": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Bogor": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Ciamis": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Cianjur": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Cirebon": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Garut": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Indramayu": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Karawang": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Kuningan": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Majalengka": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Pangandaran": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Purwakarta": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Subang": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Sukabumi": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Sumedang": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Tasikmalaya": ("", "nomina; kabupatén/kota"),
+    "Kota Bandung": ("", "nomina; kabupatén/kota"),
+    "Kota Banjar": ("", "nomina; kabupatén/kota"),
+    "Kota Bekasi": ("", "nomina; kabupatén/kota"),
+    "Kota Bogor": ("", "nomina; kabupatén/kota"),
+    "Kota Cimahi": ("", "nomina; kabupatén/kota"),
+    "Kota Cirebon": ("", "nomina; kabupatén/kota"),
+    "Kota Depok": ("", "nomina; kabupatén/kota"),
+    "Kota Sukabumi": ("", "nomina; kabupatén/kota"),
+    "Kota Tasikmalaya": ("", "nomina; kabupatén/kota"),
+    "Bandung": ("", "nomina; kabupatén/kota"),
+    "Bandung Barat": ("", "nomina; kabupatén/kota"),
+    "Bekasi": ("", "nomina; kabupatén/kota"),
+    "Bogor": ("", "nomina; kabupatén/kota"),
+    "Ciamis": ("", "nomina; kabupatén/kota"),
+    "Cianjur": ("", "nomina; kabupatén/kota"),
+    "Cirebon": ("", "nomina; kabupatén/kota"),
+    "Garut": ("", "nomina; kabupatén/kota"),
+    "Indramayu": ("", "nomina; kabupatén/kota"),
+    "Karawang": ("", "nomina; kabupatén/kota"),
+    "Kuningan": ("", "nomina; kabupatén/kota"),
+    "Majalengka": ("", "nomina; kabupatén/kota"),
+    "Pangandaran": ("", "nomina; kabupatén/kota"),
+    "Purwakarta": ("", "nomina; kabupatén/kota"),
+    "Subang": ("", "nomina; kabupatén/kota"),
+    "Sukabumi": ("", "nomina; kabupatén/kota"),
+    "Sumedang": ("", "nomina; kabupatén/kota"),
+    "Tasikmalaya": ("", "nomina; kabupatén/kota"),
+    "Banjar": ("", "nomina; kabupatén/kota"),
+    "Cimahi": ("", "nomina; kabupatén/kota"),
+    "Depok": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Lebak": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Pandeglang": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Serang": ("", "nomina; kabupatén/kota"),
+    "Kabupatén Tangerang": ("", "nomina; kabupatén/kota"),
+    "Kota Cilegon": ("", "nomina; kabupatén/kota"),
+    "Kota Serang": ("", "nomina; kabupatén/kota"),
+    "Kota Tangerang": ("", "nomina; kabupatén/kota"),
+    "Kota Tangerang Selatan": ("", "nomina; kabupatén/kota"),
+    "Lebak": ("", "nomina; kabupatén/kota"),
+    "Pandeglang": ("", "nomina; kabupatén/kota"),
+    "Serang": ("", "nomina; kabupatén/kota"),
+    "Tangerang": ("", "nomina; kabupatén/kota"),
+    "Cilegon": ("", "nomina; kabupatén/kota"),
+    "Tangerang Selatan": ("", "nomina; kabupatén/kota"),
     # Roots cited in Tatabasa Sunda Kiwari but missing from the corpus.
     "manah": ("M0", "root from grammar example"),
     "nyatakeun": ("M0", "derived root from grammar example"),
@@ -348,16 +525,39 @@ def main() -> None:
             entries[key]["flags"] = merge_flags(entries[key]["flags"], flags)
             entries[key]["notes"] = "flag addition"
 
+    # Generic words that should remain usable in normal lowercase text (not proper names).
+    LOWERCASE_COMMON = {
+        "kabupatén", "kota", "kecamatan", "bupati", "gubernur", "wali", "wakil",
+        "penjabat", "pelaksana", "petahana",
+    }
     for lemma, (flags, note) in MANUAL_ENTRIES.items():
         key = lemma.lower()
+        existing = entries.get(key)
+        preserve_lower = key in LOWERCASE_COMMON
         entries[key] = {
-            "lemma": lemma,
+            "lemma": (existing["lemma"] if existing and preserve_lower else lemma),
             "flags": flags,
             "source": "manual",
             "notes": note,
         }
+    entries["cianjur"]={"lemma":"Cianjur","flags":"","source":"manual","notes":"proper noun"}
 
-    ordered = sorted(entries.values(), key=lambda item: sort_key(item["lemma"]))
+    # user request: do not accept these forms as dictionary lemmas
+    REMOVED_FORMS = {"cianjur"}
+    ordered_list = [item for key, item in entries.items() if key != "cianjur" or item["lemma"].lower() == "cianjur" and item["lemma"] == "Cianjur"]
+    # Hunspell KEEPCASE Kc: proper names are valid only with exact dictionary casing.
+    # Do not force KEEPCASE on generic/common words.
+    PROPER_NOTE = ("proper noun", "nomina", "karajaan", "regency name", "city name", "province name",
+                   "kingdom", "sultanate", "office holder", "governor", "wali kota", "bupati ", "full name",
+                   "title", "honorific", "district name")
+    for item in ordered_list:
+        lemma = item["lemma"]
+        note = (item.get("notes") or "").lower()
+        is_proper = lemma[:1].isupper() and item["lemma"].lower() not in LOWERCASE_COMMON and (
+            any(p in note for p in PROPER_NOTE) or " " in lemma)
+        if is_proper and "Kc" not in [item["flags"][i:i+2] for i in range(0,len(item["flags"]),2)]:
+            item["flags"] += "Kc"
+    ordered = sorted(ordered_list, key=lambda item: sort_key(item["lemma"]))
     LEXICON_TSV.parent.mkdir(parents=True, exist_ok=True)
     with LEXICON_TSV.open("w", encoding="utf-8", newline="\n") as handle:
         handle.write("lemma\tflags\tsource\tnotes\n")

@@ -37,6 +37,8 @@ def affix_flags(aff_path: Path) -> set[str]:
         parts = line.split()
         if len(parts) >= 4 and parts[0] in {"PFX", "SFX"} and parts[2] in {"Y", "N"}:
             flags.add(parts[1])
+        if len(parts) >= 2 and parts[0] in {"FORBIDDENWORD", "KEEPCASE", "NEEDAFFIX", "CIRCUMFIX"}:
+            flags.add(parts[1])
     return flags
 
 
@@ -70,9 +72,9 @@ def check_structure() -> tuple[list[str], int]:
         if not line.strip():
             errors.append(f"{DIC_FILE}:{line_no}: empty entry")
             continue
-        if any(c.isspace() for c in line):
-            errors.append(f"{DIC_FILE}:{line_no}: whitespace in entry {line!r}")
         lemma, _, flags = line.partition("/")
+        if any(c.isspace() for c in lemma) and any(flags[i:i+2] not in {"Kc", "Fx"} for i in range(0, len(flags), 2)):
+            errors.append(f"{DIC_FILE}:{line_no}: multiword lemma cannot have affix flags {line!r}")
         if "/" in flags:
             errors.append(f"{DIC_FILE}:{line_no}: unexpected '/' in flags: {line!r}")
         key = lemma.lower()

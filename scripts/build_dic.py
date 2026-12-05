@@ -35,6 +35,8 @@ def affix_flags(aff_path: Path) -> set[str]:
         parts = line.split()
         if len(parts) >= 4 and parts[0] in {"PFX", "SFX"} and parts[2] in {"Y", "N"}:
             flags.add(parts[1])
+        if len(parts) >= 2 and parts[0] in {"FORBIDDENWORD", "KEEPCASE", "NEEDAFFIX", "CIRCUMFIX"}:
+            flags.add(parts[1])
     return flags
 
 
@@ -62,8 +64,11 @@ def main() -> int:
         if not lemma:
             errors.append(f"line {line_no}: empty lemma")
             continue
-        if lemma != lemma.strip() or any(c.isspace() for c in lemma):
-            errors.append(f"line {line_no}: lemma contains whitespace: {lemma!r}")
+        if lemma != lemma.strip():
+            errors.append(f"line {line_no}: lemma has leading/trailing whitespace: {lemma!r}")
+        # multiword nomina are allowed when no affix flags are attached
+        if any(c.isspace() for c in lemma) and any(flags[i:i+2] not in {"Kc", "Fx"} for i in range(0, len(flags), 2)):
+            errors.append(f"line {line_no}: multiword lemma cannot have affix flags: {lemma!r}")
         if "/" in lemma:
             errors.append(f"line {line_no}: lemma contains '/': {lemma!r}")
         key = lemma.lower()
