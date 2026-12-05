@@ -4,8 +4,10 @@ hyphenation dictionary.
 The spellchecker is built from:
 - the Sundanese Wiktionary word list;
 - the legacy Kamus Basa Sunda word list in this repository;
-- the hunspell-su lexicon and affix skeleton by Taufik Rahmadiansyah
-  (https://github.com/almamang/hunspell-su), used under MPL-2.0.
+- the hunspell-su lexicon by Taufik Rahmadiansyah, used under MPL-2.0.
+
+The affix rules are based on the morphology described in *Tatabasa Sunda
+Kiwari* (2003).
 
 Status: Phase 0. Encoding, packaging, basic affixes, and regression tests are
 in place. The morphology and the flag assignment still need an audit: the

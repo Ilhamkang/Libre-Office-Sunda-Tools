@@ -1,4 +1,4 @@
-33945
+33964
 'aén
 'ain
 'ééh
@@ -332,7 +332,7 @@ agronomi
 agrowisata
 agul/D0K0M0PNa0e0k0n0
 agun/a0
-agung/D0K0PNS0a0k0n0
+agung/D0K0PNS0a0k0n0PG
 agungkeun/k0
 agus
 agustus/a0
@@ -687,7 +687,7 @@ alumnus
 alun/K0M0a0k0
 alung/D0K0M0PNS0a0k0
 alur
-alus/D0K0M0PIPNS0a0e0k0n0
+alus/D0K0M0PIPNS0a0e0k0n0P8
 am
 ama/PIn0
 amacak
@@ -1466,6 +1466,7 @@ ara/PIT0a0n0
 ara-uru
 arab/M0
 arabistan
+arabus
 arad/M0
 arafah
 arag/M0
@@ -1814,7 +1815,7 @@ atuda
 atuh
 atum
 atung
-atur/D0K0M0PNS0a0e0k0
+atur/D0K0M0PNS0a0e0k0P6
 aturan/n0
 atyuka
 au
@@ -1851,7 +1852,7 @@ awab
 awad
 awah/PNa0
 awahan/a0
-awak/K0PNS0a0k0n0
+awak/K0PNS0a0k0n0PG
 awakan/a0
 awal/D0a0n0
 awalan/a0
@@ -1975,7 +1976,7 @@ babuhawa
 babuk/K0M0a0k0
 babun
 babut
-baca/K0M0a0k0
+baca/D0K0M0a0k0
 bacak/a0
 bacang
 bacem/M0a0
@@ -2550,7 +2551,7 @@ bapem
 bapet
 baplang/k0n0
 bapung
-bar
+bar/NG
 bar-ber
 bara/M0
 barabat
@@ -2573,7 +2574,7 @@ barajag
 barajapati
 barajatangi
 baraju/D0
-barak/M0S0
+barak/M0S0M1
 barakah
 barakal
 barakatak/a0
@@ -2927,7 +2928,7 @@ becis
 becus/K0e0
 béda/D0a0k0
 bedag/K0M0e0k0n0
-bedah/D0K0a0k0n0
+bedah/D0K0a0k0n0M1
 bedak
 bédan/a0
 bedang/K0M0a0n0
@@ -3474,7 +3475,7 @@ beungbeung/a0
 beungbeurat/K0
 beungbeurutan
 beungbleu
-beungeut/D0a0n0
+beungeut/D0a0n0SI
 beunghar/K0a0
 beungkak
 beungkat
@@ -3971,7 +3972,7 @@ bolpoin
 bolsak
 bolu
 boluy
-bom
+bom/NG
 boma
 bombastis
 bon
@@ -4530,7 +4531,7 @@ burubul/M0
 burubut/M0
 burubuy/M0
 burudug
-burudul/a0k0
+burudul/a0k0TGPT
 buruh/a0
 buruhun
 burujul
@@ -4951,7 +4952,7 @@ cantum
 cantung
 caor
 caos
-cap
+cap/NG
 capa
 capang/K0a0
 capcay
@@ -5158,7 +5159,7 @@ cékcok/D0M0P0a0k0n0
 cékcrék
 cékdam
 cekék/D0K0M0a0k0
-cekel/D0K0M0a0e0
+cekel/D0K0M0a0e0PN
 cekén/M0
 cekéng
 cékéng
@@ -5377,7 +5378,7 @@ cerpu
 ces
 cés
 cespleng
-cét
+cét/NG
 cét-cétan
 ceta/M0a0
 cetak
@@ -5569,7 +5570,7 @@ cingkud
 cingkup
 cingogo/n0
 cingok
-cinta/D0K0P0a0e0n0
+cinta/D0K0P0a0e0n0Q1
 cintamani
 cintat
 cintrang
@@ -6070,7 +6071,7 @@ dah-duh
 daha/n0
 dahalal
 dahan/PIa0e0n0
-dahar/D0K0M0P0PIS0a0e0k0n0
+dahar/D0M0Kaa0e0k0n0
 dahat-dohat
 dahay-dohoy
 dahdahan
@@ -6103,6 +6104,7 @@ daku/D0k0n0
 dakwa/D0K0a0k0
 dal
 dalah/S0n0
+dalahar
 dalai
 dalak/D0
 dalal
@@ -7752,7 +7754,7 @@ drum
 drumer
 druwiksa
 du'a
-dua/D0K0PIS0a0e0k0n0
+dua/D0K0PIS0a0e0k0n0M0
 duaan/a0e0
 dualisme
 duan-déon
@@ -7886,13 +7888,13 @@ dursila/K0a0
 durtrap
 duru/n0
 durugdug/D0a0k0n0
-duruk/D0K0a0k0
+duruk/D0K0a0k0SI
 durukduk/D0
 durung/S0
 durungdung
 duruwiksa/K0a0n0
 dus
-dusun/P0PIa0e0n0
+dusun/P0PIa0e0n0Pa
 dut
 duta
 dutawarna
@@ -8151,7 +8153,7 @@ elih/a0
 elik/M0
 élik
 éliminasi
-éling/D0K0PNS0a0e0k0n0
+éling/D0K0PNS0a0e0k0n0R1
 élingan/a0
 élingkeun/k0
 élips
@@ -9410,7 +9412,7 @@ gawar
 gawat
 gawawak
 gawayah/S0n0
-gawé/D0K0P0PIS0a0e0k0n0
+gawé/D0K0P0PIS0a0e0k0n0Pa
 gawean
 gawer
 gawil
@@ -9909,7 +9911,7 @@ gérémé
 geremet/D0a0
 gerendaka
 géréndél/n0
-gerendeng/D0K0a0k0n0
+gerendeng/D0K0a0k0n0TG
 gerendil
 gerendung
 gereneng
@@ -10021,7 +10023,7 @@ geulang/D0PIa0n0
 geuleuh/K0a0e0
 geuleuyeung/n0
 geuleuyeur
-geulis/K0PIS0a0e0n0
+geulis/Kae0M0n0
 geumeu
 geumpeur/a0k0n0
 geun
@@ -10250,7 +10252,7 @@ goléncéng
 goléndang
 golep
 golépak
-golér
+golér/M0
 golétak
 golétrak
 goléwang
@@ -10482,7 +10484,7 @@ guligah
 guliksek
 gulimeng
 gulimpang
-guling/P0S0a0
+guling/P0S0a0T0
 gulinggasahan
 gulinting
 gulipak/D0a0k0
@@ -10507,6 +10509,7 @@ gulutuk/D0a0k0n0
 guluyur/D0k0
 gumabag
 gumandarusa
+gumantung
 gumasép
 gumasépna
 gumaseum
@@ -10677,7 +10680,7 @@ guyang/P0a0k0
 guyer
 guyon/a0
 guyu
-guyub/K0P0a0k0n0
+guyub/K0P0a0k0n0Pa
 guyubud
 guyun
 guyur/D0a0k0n0
@@ -10748,7 +10751,7 @@ haji/D0K0a0k0n0
 hak
 hak-huk
 hakam
-hakan/a0n0
+hakan/a0n0PN
 hakékat/n0
 hakéki/n0
 hakeng
@@ -11505,9 +11508,9 @@ huhuh-hahah
 huhuitan
 hui/a0n0
 huis/a0n0
-huit/D0K0P0a0k0
+huit/D0K0P0a0k0M0
 hujah/n0
-hujan/D0K0PIa0e0k0n0
+hujan/D0K0PIa0e0k0n0Pe
 hujung/n0
 huk
 hukhak
@@ -11530,7 +11533,7 @@ hulung
 hulupetieun
 hulur
 huluwotan/a0n0
-huma/D0P0PIa0e0k0
+huma/D0P0PIa0e0k0Pe
 humaget
 humandeuar/K0n0
 humanisme
@@ -11757,7 +11760,7 @@ ilubiung/n0
 ilustrasi/D0M0a0k0n0
 ilyas
 ilyasa
-imah/D0K0P0PIPNS0a0e0k0n0
+imah/n0
 imahan/a0
 imajinasi/n0
 imajinatif
@@ -11850,7 +11853,7 @@ induing
 induingna
 induk/M0a0n0
 induksi
-indung/D0M0PIS0a0e0n0
+indung/D0M0PIS0a0e0n0R1
 industri/a0n0
 infak
 infanteri
@@ -13194,10 +13197,10 @@ jontrot/D0a0k0n0
 jopak/n0
 joprak
 jor
-jorag/D0K0
+jorag/D0K0M0
 jorang/P0a0
 joré/n0
-jorélat/S0a0n0
+jorélat/S0a0n0TGPT
 joréngja
 joréwat/P0
 jorjoran
@@ -13992,6 +13995,7 @@ kamudi/D0k0
 kamuktén
 kamulangkem
 kamulu
+kamulyan
 kamumu
 kamungkinan/a0
 kamuning
@@ -14085,6 +14089,7 @@ kanjut/D0K0M0S0a0
 kanker
 kanna/n0
 kano
+kanoman
 kanon/D0
 kanpas
 kanselir
@@ -17058,7 +17063,7 @@ lama/S0n0
 lamad
 lamadang
 lamak/K0a0n0
-lamar/D0S0a0k0n0
+lamar/D0S0a0k0n0M0
 lamarén
 lamari/K0n0
 lamat/S0a0
@@ -17305,7 +17310,7 @@ layah/D0k0
 layak/K0a0n0
 layan/D0K0S0a0k0n0
 layang/K0P0S0a0k0
-layar/D0K0P0a0n0
+layar/D0K0P0a0n0B0
 layeus
 layeut/D0k0n0
 layon
@@ -17446,7 +17451,7 @@ lémbon
 lémbrah
 lembu/P0a0e0n0
 lembung/K0
-lembur/D0P0PIS0a0e0k0n0
+lembur/D0P0PIS0a0e0k0n0P4
 lembut/D0a0k0n0
 lemé
 lémék/K0P0a0
@@ -17975,7 +17980,7 @@ lubang
 lubar
 lubuk
 lucir
-lucu
+lucu/Q3
 ludag
 ludah/D0a0
 ludak-lédok
@@ -18021,6 +18026,7 @@ luluy
 lumah
 lumakon
 lumaku
+lumampah
 lumar
 lumat/S0
 lumba
@@ -18292,6 +18298,7 @@ mampung
 mamrang
 man
 mana/n0
+manah/M0
 manahoréng
 manan
 manawi
@@ -22207,6 +22214,7 @@ nyasarapkeun
 nyasmitaan
 nyastra/k0
 nyat
+nyatakeun/M0
 nyaté/P0a0
 nyatet/k0
 nyatru/a0
@@ -23218,6 +23226,7 @@ palasimpar
 palastra
 palatih
 palatuk
+palaturan
 palaur/M0
 palaut
 palawa
@@ -23297,6 +23306,7 @@ pameunteu
 pamiarsa
 pamikat
 pamikul/D0PIa0e0
+pamilon
 paminding
 pamingpin/K0PIa0e0
 pamit
@@ -23440,6 +23450,7 @@ pangambung
 pangampura
 pangan
 pangangon/D0k0
+pangantén
 panganteur/D0a0
 panganyaho
 pangaos/D0k0
@@ -23453,6 +23464,7 @@ pangawang-ngawang
 pangawangunan
 pangaweruh
 pangawulaan
+pangbarakan
 pangbarubuhan
 pangbauna
 pangbéjakeun/k0
@@ -23649,6 +23661,7 @@ panyarungsum
 panyaur
 panyawah
 panyawat
+panyawéran
 panyéblokan
 panyecek
 panyedep
@@ -23714,6 +23727,7 @@ parabola
 parabon/K0a0
 parabot
 parabu
+paradaban
 paradah
 parade
 paradeu
@@ -24013,7 +24027,7 @@ patibrata
 patih/D0K0M0P0a0n0
 patihah
 patik/a0n0
-patil/D0K0
+patil/D0K0PN
 patilasan/P0S0a0n0
 patiman
 patimban
@@ -25993,7 +26007,7 @@ raket/D0K0S0a0k0n0
 rakét
 rakib
 rakicak
-rakit/D0S0a0n0
+rakit/D0S0a0n0M0
 rakrak/D0K0a0
 rakrakaneun
 raksa/D0K0e0k0
@@ -26612,7 +26626,7 @@ rémpo
 rempod/D0a0k0
 rempon
 rempu/D0k0
-rempug/D0K0P0PIa0k0n0
+rempug/D0K0P0PIa0k0n0B0
 rempuh
 remujung
 remuk/a0k0
@@ -26852,7 +26866,7 @@ reuay
 reuceuh/D0
 reueuk/K0a0
 reueun
-reueus/K0a0e0n0
+reueus/K0a0e0n0Pe
 reueuy/D0PIe0
 reugeu
 reugeujeug/K0a0
@@ -27154,7 +27168,7 @@ rohulkudus
 rois
 rojéh
 rojok/D0a0k0
-rojong/D0K0a0
+rojong/D0K0a0PN
 rok
 roké
 roker
@@ -27437,7 +27451,7 @@ rurub/K0
 ruruba
 rurud/K0
 rurug
-ruruh/P0PIa0
+ruruh/P0PIa0P4
 ruruhit/D0a0
 ruruk
 rurumpaheun
@@ -29445,7 +29459,7 @@ seureuh/a0
 seureung/P0PIa0
 seureuweul
 seureuyeuh
-seuri
+seuri/Q3
 seurpleus
 seuseug
 seuseuh/D0K0M0a0e0
@@ -29684,6 +29698,7 @@ sindir/D0K0M0S0a0k0n0
 sinduk/n0
 sindur
 sinéas
+sinerat
 sineureut
 sing
 sing-sing
@@ -31085,7 +31100,7 @@ tangtukeun/k0
 tangtung/D0K0M0S0a0e0k0n0
 tangulu
 tangwangan
-tani/K0P0a0n0
+tani/K0P0a0n0P6
 taniman
 taniwati
 tanjag
@@ -31848,6 +31863,7 @@ tindes/D0K0M0a0
 tindi
 tindih/D0K0M0a0k0
 tindik/D0M0
+tinemu
 tiner
 tineung/K0M0
 ting
@@ -32159,6 +32175,7 @@ tinjel/M0
 tinjo
 tinju
 tinjul/M0
+tinulis
 tinun/D0M0a0e0n0
 tinya
 tinyuh/D0K0M0e0k0
@@ -32220,6 +32237,7 @@ titirah/D0P0a0k0
 titis/D0K0M0P0a0e0
 titisara
 titit
+titsolédat
 tiung/D0K0M0S0a0k0n0
 tiup/D0K0M0a0k0n0
 tiupan/e0
@@ -32534,7 +32552,7 @@ tuman
 tumang
 tumaninah
 tumaréptép
-tumbak
+tumbak/PNM0
 tumbal/D0
 tumbas/M0
 tumbila
@@ -32543,6 +32561,7 @@ tumbuk
 tumbung
 tumenga
 tumenggung
+tumetep
 tumiba/D0k0n0
 tumila
 tumorék
@@ -33227,7 +33246,7 @@ wajib/D0K0S0a0k0n0
 wajibulwujud
 wajik
 wajir
-wajit/n0
+wajit/n0M0
 wak
 wak-wék-wok
 waka
@@ -33849,7 +33868,7 @@ yudieum/a0
 yudisial
 yudistira
 yudo
-yuga/D0a0k0n0
+yuga/D0a0k0n0M0
 yunani
 yungyun/K0
 yuni/S0

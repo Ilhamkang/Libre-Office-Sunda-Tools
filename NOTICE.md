@@ -3,15 +3,18 @@
 This repository combines several sources. File-specific notices take
 precedence over the repository-wide `LICENSE`.
 
-## Dictionary and affix data
+## Dictionary data and linguistic reference
 
-- **hunspell-su** by Taufik Rahmadiansyah
-  <https://github.com/almamang/hunspell-su>
-  commit `d335421c6814a28686749ddeb3d65c064fb418db`.
-  The original files are available under
+- **hunspell-su** by Taufik Rahmadiansyah, commit
+  `d335421c6814a28686749ddeb3d65c064fb418db`.
+  The original corpus files are available under
   `MPL-2.0 OR GPL-2.0-only OR LGPL-2.1-only`.
-  This project uses the **MPL-2.0** option for the derived `su_ID.aff` and
-  `su_ID.dic` data. The original files are kept in `vendor/almamang/`.
+  This project uses the **MPL-2.0** option for the derived dictionary data.
+  The original corpus files are kept in `vendor/hunspell-su/`.
+
+- The affix and morphology rules are based on **Tatabasa Sunda Kiwari**
+  (2003), the modern Sundanese grammar reference. The grammar text is a
+  linguistic reference only; it is not redistributed with this package.
 - **Kamus Basa Sunda** (Sacadibrata/Satjadibrata) and the legacy
   `dictionary_SU.txt` word list, as referenced by the original repository.
 - **Wikikamus Basa Sunda** (<https://su.wiktionary.org>) for part of the

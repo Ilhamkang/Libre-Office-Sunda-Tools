@@ -3,7 +3,7 @@
 - `lexicon.tsv` — master lexicon. Columns:
   - `lemma` — headword as written in the dictionary.
   - `flags` — Hunspell affix flags, concatenated two-character groups.
-  - `source` — `almamang`, `local`, or `manual`.
+  - `source` — `hunspell-su`, `local`, or `manual`.
   - `notes` — provenance or review note.
 - `phrases.txt` — multi-word expressions kept out of the Hunspell `.dic`.
 - `review_queue.tsv` — heuristic review list; nothing here is removed

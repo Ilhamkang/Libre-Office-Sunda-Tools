@@ -16,7 +16,7 @@ pamenggal kecap (hyphenation).
 - `data/phrases.txt` — frasa multi-kata yang tidak dimasukkan ke `.dic`.
 - `data/review_queue.tsv` — entri yang perlu ditinjau (OCR, kata serapan,
   singkatan, kandidat kata Indonesia).
-- `vendor/almamang/` — snapshot sumber `hunspell-su` untuk reproduksibilitas.
+- `vendor/hunspell-su/` — snapshot korpus `hunspell-su` untuk reproduksibilitas.
 
 ## Build
 
@@ -39,20 +39,26 @@ cakupan korpus dilewati.
 
 - [Wikikamus Basa Sunda](https://su.wiktionary.org) — daftar lema.
 - Kamus Basa Sunda (Sacadibrata/Satjadibrata) — rujukan kosakata.
-- [hunspell-su](https://github.com/almamang/hunspell-su) oleh Taufik
-  Rahmadiansyah — leksikon dan kerangka afiks, digunakan di bawah MPL-2.0.
+- **hunspell-su** oleh Taufik Rahmadiansyah — korpus leksikon, digunakan di
+  bawah MPL-2.0. Analisis morfologi dalam proyek ini disusun ulang dari
+  *Tatabasa Sunda Kiwari* (2003), bukan dari kerangka afiks sumber korpus.
 - Kamus Indonesia karya Benitius Brevoort — dasar historis paket ini.
 
 Rincian atribusi dan lisensi ada di [NOTICE.md](NOTICE.md).
 
 ## Keterbatasan yang masih diketahui
 
-- Penugasan flag dari sumber masih terlalu longgar. Contoh bentuk yang ikut
-  diterima tetapi perlu ditinjau: `diimah`, `kaimah`, `paimah`, `piimah`.
-  Daftarnya ada di `data/known_overgeneration.txt`.
-- Aturan `N-`/`paN-` baru mencakup beberapa huruf awal; alomorf untuk
-  d/g/j/h sudah ditambahkan, tetapi l/m/n/r/w/y dan bentuk khusus masih
-  perlu verifikasi.
+- Sebagian penugasan flag dari korpus masih longgar. Bentuk yang sudah
+  diketahui salah sekarang masuk `tests/reject.txt`; kasus baru dicatat di
+  `data/known_overgeneration.txt`.
+- Alomorf `N-` dan `paN-` mengikuti Bagan 3.14 *Tatabasa Sunda Kiwari*,
+  termasuk `nga-` untuk l/m/n/ny/r/w/y, `nge-` untuk kata saengang, dan
+  varian khusus `nga-` untuk basis berawal `b`.
+- Seselan `-ar-`, `-in-`, dan `-um-` tidak bisa dinyatakan sebagai aturan
+  `PFX`/`SFX` Hunspell. Bentuk leksikalisasi yang dicontohkan grammar
+  didaftarkan sebagai entri eksplisit.
+- Awortan vokal (`kabudayaan` → `kabudayan`, `kabupatian` → `kabupatén`)
+  juga ditangani sebagai entri eksplisit karena melibatkan perubahan vokal.
 - Sebagian entri hasil OCR perlu ditinjau. Lihat `data/review_queue.tsv`.
 - Pola hyphenation belum divalidasi untuk `é`, `eu`, `ng`, `ny`, dan kata
   ulang.

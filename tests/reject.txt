@@ -7,3 +7,18 @@ bersihkan
 kebersihan
 memperbaiki
 dimana
+
+# Wrong nasal allomorphs / overgenerated derivations
+ngabaca
+mbedah
+mbom
+ncét
+diimah
+kaimah
+paimah
+piimah
+padahar
+pidahar
+sadahar
+pigeulis
+sageulis

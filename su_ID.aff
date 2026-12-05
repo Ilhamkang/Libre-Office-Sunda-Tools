@@ -3,25 +3,17 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# Based on hunspell-su by Taufik Rahmadiansyah:
-#   https://github.com/almamang/hunspell-su
-# Adapted for LibreOffice Sunda Tools.  See NOTICE.md for attribution.
+# Affix rules for Sundanese.
 #
-# Affix file for Sundanese dictionary
-# Adapted from hunspell-id structure
+# The morphology follows Tatabasa Sunda Kiwari (2003). The source corpus is
+# the hunspell-su lexicon; its affix skeleton is not used here. See NOTICE.md
+# for attribution and licensing.
 #
-# Prefixes are abbreviated with UPPERCASE letters
-# Suffixes are abbreviated with lowercase letters.
-#
-# D0, K0, T0 etc. are primary prefixes (di-, ka-, ti-)
-# K1, P1 etc. are the first part of circumfixes (ka-an, pa-an)
-# Ka, Pa etc. are the second part of circumfixes
-# M0, PN are nasal prefixes (N-, paN-) with letter elision
-#
-# NOTE: the D1/K1/S1/P1/P2 and circumfix suffix blocks are kept for the
-# upcoming morphology audit; they are not yet used by the lexicon.
-#
-# Sorted alphabetically: UPPERCASE first, then lowercase
+# Prefixes are abbreviated with UPPERCASE letters, suffixes with lowercase.
+# D0, K0, T0 etc. are primary prefixes (di-, ka-, ti-).
+# K1/P1/P2/P3/P5/P7 etc. are the prefix halves of confixes.
+# Ka/Pa/Pe/P4/P6/P8 etc. are the suffix halves of confixes.
+# M0, M1, NG, PN are nasal prefixes (N-, paN-) with their allomorphs.
 
 SET UTF-8
 TRY aeiouéngkprtslmdhbcyjywfvzAEIOUÉNGKPRTSLMDHBCYJYWFVZ
@@ -88,31 +80,98 @@ PFX P2 0 pi/A1  .
 SFX Pe Y 1      # -eun (pi-eun)
 SFX Pe 0 eun/P2A1 .
 
+PFX B0 Y 1      # ba- (balayar, barempug)
+PFX B0 0 ba     .
+
+PFX SI Y 1      # si- (sibeungeut, siduruk)
+PFX SI 0 si     .
+
+PFX TG Y 1      # ting- (tinggerendeng)
+PFX TG 0 ting   .
+
+PFX PT Y 1      # pating- (patingjorélat)
+PFX PT 0 pating .
+
+PFX PG Y 1      # pang- (pangawak, pangagung)
+PFX PG 0 pang   .
+
+PFX P3 Y 1      # pi- (for pi-an confix)
+PFX P3 0 pi/A1  .
+
+SFX P4 Y 1      # -an (pi-an)
+SFX P4 0 an/P3A1 .
+
+PFX P5 Y 1      # per- (for per-an confix)
+PFX P5 0 per/A1 .
+
+SFX P6 Y 1      # -an (per-an)
+SFX P6 0 an/P5A1 .
+
+PFX P7 Y 1      # pang- (for pang-na confix)
+PFX P7 0 pang/A1 .
+
+SFX P8 Y 1      # -na (pang-na)
+SFX P8 0 na/P7A1 .
+
+PFX Q1 Y 3      # pika- with active/passive forms
+PFX Q1 0 pika    .       # pikacinta
+PFX Q1 0 dipika  .       # dipikacinta
+PFX Q1 0 mika    .       # mikacinta
+
+PFX Q2 Y 1      # pika- (for pika-eun confix)
+PFX Q2 0 pika/A1 .
+
+SFX Q3 Y 1      # -eun (pika-eun)
+SFX Q3 0 eun/Q2A1 .
+
+PFX R1 Y 4      # pi- with di-/ka-/N- (piindung, dipiindung, miindung)
+PFX R1 0 pi     .        # piindung
+PFX R1 0 dipi   .        # dipiindung
+PFX R1 0 kapi   .        # kapiindung
+PFX R1 0 mi     .        # miindung
+
 # ------------------------------------------
 # NASALIZATION (M-, N-, NY-, NG-)
 # ------------------------------------------
 
-PFX M0 Y 11     # N- (Active Verb Nasalization)
-PFX M0 p m      p       # pecak -> mecak
-PFX M0 b m      b       # bawa -> mawa
-PFX M0 t n      t       # tulis -> nulis
-PFX M0 c ny     c       # cokot -> nyokot
-PFX M0 s ny     s       # singlar -> nyinglar
-PFX M0 k ng     k       # kirim -> ngirim
+PFX M0 Y 19     # N- (Bagan 3.14)
+PFX M0 p m      p        # pacul -> macul
+PFX M0 b m      b        # baca -> maca
+PFX M0 f m      f        # fitnah -> mitnah
+PFX M0 t n      t        # tulis -> nulis
+PFX M0 c ny     c        # cokot -> nyokot
+PFX M0 s ny     s        # sugu -> nyugu
+PFX M0 k ng     k        # kawih -> ngawih
 PFX M0 0 ng     [aeioué] # ala -> ngala
-PFX M0 0 nga    d       # dahar -> ngadahar
-PFX M0 0 nga    g       # guna -> ngaguna
-PFX M0 0 nga    j       # jual -> ngajual
-PFX M0 0 nga    h       # hakan -> ngahakan
+PFX M0 0 nga    ny       # nyatakeun -> nganyatakeun
+PFX M0 0 nga    n[^y]    # nanya -> ngananya
+PFX M0 0 nga    d        # dahar -> ngadahar
+PFX M0 0 nga    g        # golér -> ngagolér
+PFX M0 0 nga    h        # huit -> ngahuit
+PFX M0 0 nga    j        # jorag -> ngajorag
+PFX M0 0 nga    l        # lamar -> ngalamar
+PFX M0 0 nga    m        # manah -> ngamanah
+PFX M0 0 nga    r        # rakit -> ngarakit
+PFX M0 0 nga    w        # wajit -> ngawajit
+PFX M0 0 nga    y        # yuga -> ngayuga
 
-PFX PN Y 7      # paN- (Agentive/Instrumental Noun Nasalization)
-PFX PN p pam    p       # pikir -> pamikir
-PFX PN b pam    b       # bawa -> pamawa
-PFX PN t pan    t       # tulis -> panulis
-PFX PN c pany   c       # cakra -> panyakra
-PFX PN s pany   s       # singlar -> panyinglar
-PFX PN k pang   k       # kirim -> pangirim
+PFX M1 Y 1      # N- with nga- for b-initial roots (bedah -> ngabedah)
+PFX M1 0 nga    b
+
+PFX NG Y 1      # N- with nge- for monosyllabic roots (bom -> ngebom)
+PFX NG 0 nge    .
+
+PFX PN Y 10     # paN- (Agentive/Instrumental Noun Nasalization)
+PFX PN p pam    p        # pikir -> pamikir
+PFX PN b pam    b        # bawa -> pamawa
+PFX PN f pam    f        # fitnah -> pamitnah
+PFX PN t pan    t        # tulis -> panulis
+PFX PN c pany   c        # cekel -> panyekel
+PFX PN s pany   s        # sawér -> panyawér
+PFX PN k pang   k        # karang -> pangarang
 PFX PN 0 pang   [aeioué] # ala -> pangala
+PFX PN 0 pang   ny       # nyatakeun -> pangnyatakeun
+PFX PN 0 pang   [dghjlmnrwy] # rojong -> pangrojong
 
 # ==========================================
 # PURE SUFFIXES
