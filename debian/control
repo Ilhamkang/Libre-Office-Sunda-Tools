@@ -4,6 +4,7 @@ Priority: optional
 Maintainer: Sundanese Dictionary Maintainers <maintainer@example.com>
 Build-Depends:
  debhelper-compat (= 13),
+ python3,
 Rules-Requires-Root: no
 Standards-Version: 4.6.2
 Homepage: https://github.com/atriwidada/Libre-Office-Sunda-Tools
