@@ -7,7 +7,7 @@ pamenggal kecap (hyphenation).
 > Kiwari* (2003); tes terima/tolak, cakupan korpus, dan paket OXT sudah
 > berjalan. Audit penugasan flag dan entri masih berkelanjutan.
 
-## Eusi paket
+## Eusi gémbolan
 
 - `su_ID.dic` — kamus Hunspell, dihasilkan dari `data/lexicon.tsv`.
 - `su_ID.aff` — aturan afiks basa Sunda.
@@ -38,10 +38,8 @@ cakupan korpus dilewati.
 ## Sumber data
 
 - [Wikikamus Basa Sunda](https://su.wiktionary.org) — daftar lema.
-- Kamus Basa Sunda (Sacadibrata/Satjadibrata) — rujukan kosakata.
 - R. Satjadibrata, *Kamus Basa Sunda*, cetakan ketiga (2005, Kiblat Buku
-  Utama) — lema + sublema (kata tunggal) dipakai tanpa definisi. PDF sumber
-  tidak didistribusikan.
+  Utama) — untuk menentukan lema + sublema (kata tunggal) tanpa menyertakan definisi.
 - **hunspell-su** oleh Taufik Rahmadiansyah — korpus leksikon, digunakan di
   bawah MPL-2.0. Analisis morfologi dalam proyek ini disusun ulang dari
   *Tatabasa Sunda Kiwari* (2003), bukan dari kerangka afiks sumber korpus.
@@ -60,7 +58,7 @@ Rincian atribusi dan lisensi ada di [NOTICE.md](NOTICE.md).
 - Seselan `-ar-`, `-in-`, dan `-um-` tidak bisa dinyatakan sebagai aturan
   `PFX`/`SFX` Hunspell. Bentuk leksikalisasi yang dicontohkan grammar
   didaftarkan sebagai entri eksplisit.
-- Awortan vokal (`kabudayaan` → `kabudayan`, `kabupatian` → `kabupatén`)
+- Sandi vokal (`kabudayaan` → `kabudayan`, `kabupatian` → `kabupatén`)
   juga ditangani sebagai entri eksplisit karena melibatkan perubahan vokal.
 - Pola hyphenation belum divalidasi untuk `é`, `eu`, `ng`, `ny`, dan kata
   ulang.
