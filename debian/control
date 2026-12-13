@@ -1,0 +1,41 @@
+Source: hunspell-su
+Section: text
+Priority: optional
+Maintainer: Sundanese Dictionary Maintainers <maintainer@example.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ python3,
+Rules-Requires-Root: no
+Standards-Version: 4.6.2
+Homepage: https://github.com/atriwidada/Libre-Office-Sunda-Tools
+
+Package: hunspell-su
+Architecture: all
+Depends:
+ ${misc:Depends},
+Recommends:
+ hunspell,
+ libreoffice-core,
+Suggests:
+ hyphen-su,
+Provides:
+ hunspell-dictionary,
+ hunspell-dictionary-su,
+Description: Sundanese Hunspell dictionary
+ Sundanese (su) spellchecking dictionary for Hunspell and
+ LibreOffice.
+
+Package: hyphen-su
+Architecture: all
+Depends:
+ ${misc:Depends},
+Recommends:
+ libreoffice-core,
+Suggests:
+ hunspell-su,
+Provides:
+ hyphen-dictionary,
+ hyphen-dictionary-su,
+Description: Sundanese hyphenation dictionary
+ Sundanese (su) hyphenation dictionary for LibreOffice and
+ compatible applications.

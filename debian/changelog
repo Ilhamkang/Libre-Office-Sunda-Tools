@@ -1,0 +1,10 @@
+hunspell-su (2.1.2-1) unstable; urgency=medium
+
+  * Initial Debian packaging for Sundanese Hunspell spellchecker
+    (su_ID) and hyphenation (hyph_su_ID) dictionaries.
+  * Reflects upstream 2.1.2 updates, including sun-ID locale and
+    capitalized noun fixes, morphology reworked from Tatabasa Sunda
+    Kiwari (2003), and audited lexicon updates from Kamus Basa Sunda
+    Satjadibrata (2005) and vendor/hunspell-su.
+
+ -- Andika Triwidada <andika@gmail.com>  Sat, 12 Dec 2026 10:09:00 +0700
